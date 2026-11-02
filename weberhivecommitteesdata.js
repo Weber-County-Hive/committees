@@ -116,6 +116,18 @@ const COMMITTEES = [
     tags: ["regional planning", "transportation", "grants", "appointed officials"],
     page: "weber-hive-committee-wfrc-wfedd.html",
     status: "live"
+  },
+  {
+    id: "board-wave",
+    name: "The Board Wave, 2023–2026",
+    short: "BOARDS",
+    chambers: "Advisory boards and commissions · 2023–2026 sessions",
+    controls: "Boards and commissions the Legislature created or restructured in the last four sessions",
+    summary: "Utah created or restructured at least nine advisory boards and commissions in the last four legislative sessions. This page tracks each one against a seven-dimension accountability rubric.",
+    date: "2026-08-30",
+    tags: ["appointed officials", "transparency"],
+    page: "weber-hive-committee-board-rubric.html",
+    status: "live"
   }
 ];
 

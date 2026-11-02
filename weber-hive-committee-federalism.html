@@ -11,9 +11,9 @@
   :root{
     --ink:#1e2a22;
     --ink-soft:#2c3a30;
-    --paper:#ece5d1;
-    --paper-card:#f7f2e4;
-    --paper-line:#d8cfb2;
+    --paper:#ffffff;
+    --paper-card:#f5f7f5;
+    --paper-line:#d5dcd6;
     --water:#2c6e76;
     --mineral:#a6552e;
     --energy:#b6842a;
@@ -22,8 +22,8 @@
     --help:#4c6b3c; --help-soft:#e5ecdb;
     --mixed:#b6842a; --mixed-soft:#f6ecd6;
     --harm:#a13f2c; --harm-soft:#f4ded7;
-    --dead:#6b6255; --dead-soft:#e8e2d2;
-    --planned:#8a8271; --planned-soft:#e8e2d2;
+    --dead:#6b6255; --dead-soft:#eef1ee;
+    --planned:#8a8271; --planned-soft:#eef1ee;
   }
   *{box-sizing:border-box;}
   body{margin:0;background:var(--paper);color:var(--ink);font-family:'Spectral',serif;line-height:1.6;}
@@ -41,7 +41,7 @@
 
   nav.jump{background:var(--ink);padding:14px 0;position:sticky;top:0;z-index:10;}
   nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;}
-  nav.jump button{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.03em;background:transparent;color:#e8e2cf;border:1px solid #445044;padding:6px 12px;border-radius:20px;cursor:pointer;}
+  nav.jump button{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.03em;background:transparent;color:#eef1ee;border:1px solid #445044;padding:6px 12px;border-radius:20px;cursor:pointer;}
   nav.jump button:hover{background:var(--federal);border-color:var(--federal);color:#fff;}
 
   section{padding:52px 0;border-bottom:1px solid var(--paper-line);}
@@ -72,12 +72,12 @@
   .flip-card.is-flipped .flip-card-inner{transform:rotateY(180deg);}
   .flip-card-front, .flip-card-back{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:8px;border:1px solid var(--paper-line);padding:18px 18px;overflow:hidden;display:flex;flex-direction:column;}
   .flip-card-front{background:var(--paper-card);justify-content:space-between;}
-  .flip-card-back{background:var(--ink);color:#e8e2cf;transform:rotateY(180deg);overflow-y:auto;}
+  .flip-card-back{background:var(--ink);color:#eef1ee;transform:rotateY(180deg);overflow-y:auto;}
   .flip-card .name{font-family:'Bitter',serif;font-weight:700;font-size:1.05rem;line-height:1.25;}
   .flip-card .role{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--ink-soft);margin-top:6px;line-height:1.4;}
   .flip-card .flip-hint{font-family:'IBM Plex Mono',monospace;font-size:.68rem;color:var(--federal);letter-spacing:.06em;margin-top:auto;padding-top:10px;}
   .flip-card-back .back-label{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:#b7a8e0;margin-bottom:8px;}
-  .flip-card-back p{font-family:'Spectral',serif;font-size:.85rem;line-height:1.5;margin:0;color:#e8e2cf;}
+  .flip-card-back p{font-family:'Spectral',serif;font-size:.85rem;line-height:1.5;margin:0;color:#eef1ee;}
   .flip-card-back .flip-hint{color:#b7a8e0;font-family:'IBM Plex Mono',monospace;font-size:.66rem;margin-top:auto;padding-top:10px;}
 
   .timeline{border-left:3px solid var(--federal);margin-left:8px;padding-left:22px;}
@@ -93,15 +93,68 @@
 
   table.tally{width:100%;border-collapse:collapse;margin-top:14px;font-size:.92rem;}
   table.tally th, table.tally td{border:1px solid var(--paper-line);padding:8px 10px;text-align:left;}
-  table.tally th{background:var(--ink);color:#f0ead9;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.05em;}
+  table.tally th{background:var(--ink);color:#f5f7f5;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.05em;}
 
-  footer{background:var(--ink);color:#cfc7ae;padding:40px 0;}
-  footer .brand{font-family:'IBM Plex Mono',monospace;letter-spacing:.1em;font-weight:600;color:#f0ead9;}
+  footer{background:var(--ink);color:#d5dcd6;padding:40px 0;}
+  footer .brand{font-family:'IBM Plex Mono',monospace;letter-spacing:.1em;font-weight:600;color:#f5f7f5;}
   footer .fine{font-size:.8rem;color:#a39c86;max-width:680px;margin-top:8px;}
-  footer a{color:#d8cfb2;}
+  footer a{color:#d5dcd6;}
+.hbx-top{margin:0}
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;display:block;margin-top:2px}
+.hb-line-top{font-family:Georgia,serif;color:#e8d9b5;font-size:12.5px;display:block;margin-top:3px;line-height:1.4}
+.hbx-slim{background:#0e2438;color:#dbe7f0;font:600 14px/1.4 Arial,sans-serif;padding:7px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hbx-slim a{color:#F3E3B3;text-decoration:underline}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;line-height:1.5}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px}
+.hb-foot .hb-name,.hb-foot .hb-sub{display:block}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block}
+.hb-line{max-width:720px;margin:14px auto 0;color:#e8d9b5;font-size:15.5px;line-height:1.5}
+.hb-tips{margin:16px 0 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hb-btn{display:inline-block;border:2px solid #d4af37;background:#d4af37;color:#0d0b0a!important;font:700 15px Georgia,serif;padding:10px 18px;border-radius:6px;text-decoration:none!important}
+.hb-btn2{background:transparent;color:#d4af37!important}
+.hb-small{font-size:12.5px;color:#8a7650;margin:6px 0 0}
+.hb-small a{color:#d4af37;text-decoration:underline}
+.hb-foot p{max-width:720px;margin-left:auto!important;margin-right:auto!important}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hbx-tool:hover{border-color:#13233F}.hbx-cnchip b{color:#1f5f9e;font-family:ui-monospace,Menlo,monospace}
+.hbx-jump{flex-basis:100%;order:5;border:1px solid #c8cfd6;border-radius:6px;background:#fff;color:#13233F}.hbx-jump summary{cursor:pointer;padding:9px 13px;font:700 15px Arial,sans-serif}
+.hbx-jump ol{margin:0;padding:4px 16px 12px 36px}.hbx-jump li{margin:6px 0;font-size:16.5px}.hbx-jump a{color:#13233F}
+.hbx-shelfwrap{background:#0e2438;color:#dbe7f0;padding:26px 20px 30px;font:16px/1.5 Arial,sans-serif;margin-top:48px;position:relative;z-index:1}
+.hbx-shelfwrap .in{max-width:900px;margin:0 auto}
+.hbx-shelf{border:2px dashed #9fd0ee;border-radius:10px;padding:16px 18px}
+.hbx-cn-big{font:600 17px ui-monospace,Menlo,monospace;margin-bottom:12px;color:#fff}.hbx-cn-big b{color:#9fd0ee}
+.hbx-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.hbx-nav-btn{flex:1;min-width:220px;background:#12304a;border:1px solid #4d86ad;border-radius:8px;padding:12px 14px;color:#fff!important;text-decoration:none!important;font-size:16px}.hbx-nav-btn b{color:#9fd0ee;font-family:ui-monospace,Menlo,monospace}.hbx-off{opacity:.5}
+.hbx-list summary{cursor:pointer;font-weight:700;padding:6px 0}.hbx-list ol{list-style:none;margin:6px 0 0;padding:0}.hbx-list li{padding:6px 0;border-bottom:1px solid #2b4a63}.hbx-list a{color:#fff!important;text-decoration:none}
+.hbx-shelf-head{color:#9fd0ee;font:600 13px ui-monospace,Menlo,monospace;letter-spacing:.1em}.hbx-cn{font-family:ui-monospace,Menlo,monospace;color:#9fd0ee;margin-right:6px}
+.hbx-find{margin:14px 0 4px}.hbx-find label{display:block;font-weight:700;margin-bottom:6px}.hbx-find div{display:flex;gap:8px;flex-wrap:wrap}.hbx-find input{flex:1;min-width:0;width:100%;padding:12px 14px;font-size:17px;border:2px solid #4d86ad;border-radius:6px;color:#13233F;background:#fff}.hbx-find button{padding:12px 18px;font-size:16px;font-weight:700;background:#9fd0ee;color:#0e2438;border:0;border-radius:6px;cursor:pointer}
+.hbx-search{font-size:15px;margin-top:12px}.hbx-search a,.hbx-search b{color:#9fd0ee}
+.hbx-totop{display:none;position:fixed;right:16px;bottom:16px;z-index:50;background:#0e2438;color:#fff!important;border:2px solid #9fd0ee;border-radius:24px;padding:10px 16px;font:700 15px Arial,sans-serif;text-decoration:none!important;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hbx-dates{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+@media(max-width:600px){.hb-bar img{width:38px;height:38px}.hb-line-top{font-size:11.5px}}
+@media print{.hbx-tools,.hbx-totop{display:none}}
+/* Text sizes matched to the other Hive repos (Nov. 2, 2026): 19px reading text */
+main p:not(.dek):not(.kicker):not(.eyebrow):not(.hbx-dates),main li,article p,article li,section p,section li,.wrap > p:not(.dek):not(.hbx-dates):not(.fine),.note,.callout,.callout p,.sheet > p:not(.hbx-dates):not(.dek){font-size:19px!important;line-height:1.6}
+.acc-inner p,blockquote p,.lede,.standfirst{font-size:19px!important;line-height:1.6}
+details li,details p,td,.flip-back,.flip-card-back,.card p,.why-row,.gap-steps div,.tl-desc,.bill-desc,.committee-controls,.sources-list li,.src li,.tl-text,.step-text,dl dd,.teaser,.face p,.face.back{font-size:17px!important;line-height:1.55}
+.rubric-item,.pc-finding,.caveat,.compare-box p,.bill-meta,.dims,.legend-item,.related,.companions{font-size:15px!important}
+.hbx-dates{font-family:ui-monospace,Menlo,monospace;font-size:13px;letter-spacing:.03em;margin-top:12px}
+.cm-note{max-width:900px;margin:36px auto 0;padding:20px 20px 8px;border-top:1px solid #d5dcd6;font-size:15px;line-height:1.6;color:#3a4a40}
+.cm-note .wrap{max-width:none;padding:0}
+.hb-foot .hb-name{font-size:16px}
+.hbx-tools{margin-bottom:14px}
+.hbx-shelfwrap+.hb-foot{margin-top:0}
+.hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
 </style>
 </head>
 <body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>committees · CM 100.04</span><span><a href="index.html">← Committees Board</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
 
 <header class="hero">
   <div class="wrap">
@@ -109,6 +162,7 @@
     <h1>Federalism Commission</h1>
     <div class="chambers">Senate interim &middot; House interim &middot; joint body &middot; established 2013, rebuilt 2025</div>
     <div class="dek">Studies and recommends legislation on federal&ndash;state relations &mdash; but the statute doesn&rsquo;t stop there: it tasks a public university with designing a national organization and recruiting private-sector help to sell it to other states.</div>
+    <p class="hbx-dates" style="color:#4a4f45">Posted Aug. 21, 2026 &middot; Page look updated Nov. 2, 2026</p>
     <p class="summary">A body established in 2013 was rebuilt across three 2025 bills into something with real machinery: a university-housed institute tasked by statute with building a 50-state network, a PR contract that helped fund an actual lawsuit, and a pipeline that routes every federal guidance letter received by any state agency to its chairs. Its public record shows no engagement when the target moved from federal land to federal AI policy.</p>
   </div>
 </header>
@@ -549,13 +603,13 @@
   </div>
 </section>
 
-<footer>
+<div class="cm-note">
   <div class="wrap">
-    <div class="brand">THE WEBER COUNTY HIVE</div>
-    <p style="margin-top:.6em;">Accountability journalism for Weber County and Utah state government.</p>
     <p class="fine">This page reflects the Hive&rsquo;s own editorial assessment, built from Utah Code, the Commission&rsquo;s own public reports and meeting minutes, and public reporting. Commission members were not contacted for comment; this page relies on the public record only. Corrections welcome.</p>
   </div>
-</footer>
+</div>
+<div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Committees Board</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
 
 <script>
   document.querySelectorAll('[data-scroll-to]').forEach(btn=>{
@@ -574,6 +628,7 @@
   });
 </script>
 
+<script src="cm-shelf.js?v=1"></script>
 <script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
