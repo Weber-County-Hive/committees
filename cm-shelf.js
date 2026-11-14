@@ -38,6 +38,11 @@ var HBX = {
       "name": "Federalism Commission"
     },
     {
+      "callNumber": "CM 100.05",
+      "slug": "weber-hive-committee-judicial-confirmation",
+      "name": "Senate Judicial Confirmation Committee"
+    },
+    {
       "callNumber": "CM 200.01",
       "slug": "weber-hive-committee-mida-board",
       "name": "MIDA's Board: Seven Seats"

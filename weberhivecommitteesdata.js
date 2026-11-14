@@ -58,6 +58,18 @@ const COMMITTEES = [
     status: "live"
   },
   {
+    id: "judicial-confirmation",
+    name: "Senate Judicial Confirmation Committee",
+    short: "SJC",
+    chambers: "Senate · 7 members · confirms every judge the governor appoints",
+    controls: "Hearings and recommendations on every Utah judicial appointment",
+    summary: "Three of its seven senators also sit on the Judiciary committees that heard 2026's court bills. Now they question the nominees for the seats those bills created. Every hearing, every vote, and the claims made in the room checked against the record.",
+    date: "2026-11-13",
+    tags: ["legislature", "courts", "judges", "child welfare", "transparency"],
+    page: "weber-hive-committee-judicial-confirmation.html",
+    status: "live"
+  },
+  {
     id: "alpr-oversight",
     name: "ALPR Oversight",
     short: "ALPR",
