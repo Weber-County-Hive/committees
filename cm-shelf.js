@@ -43,6 +43,11 @@ var HBX = {
       "name": "Senate Judicial Confirmation Committee"
     },
     {
+      "callNumber": "CM 100.06",
+      "slug": "weber-hive-committee-cib-confirmation",
+      "name": "Who Hands Out the Mineral Lease Money (CIB confirmations)"
+    },
+    {
       "callNumber": "CM 200.01",
       "slug": "weber-hive-committee-mida-board",
       "name": "MIDA's Board: Seven Seats"

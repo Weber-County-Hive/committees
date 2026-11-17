@@ -70,6 +70,18 @@ const COMMITTEES = [
     status: "live"
   },
   {
+    id: "cib-confirmation",
+    name: "Senate Economic Development & Workforce Services Confirmation Committee",
+    short: "CIB",
+    chambers: "Senate · 7 members · vets the governor's picks for the Community Impact Board",
+    controls: "Who sits on the board that hands out Utah's mineral lease money",
+    summary: "The governor picks the members of the board that lends and grants Utah's mineral lease money to rural towns and counties; these seven senators vet each pick first. On Nov. 16, 2026 they recommended Sam Steed 6–0–1. Every hearing, every vote, and who sits where.",
+    date: "2026-11-17",
+    tags: ["legislature", "mineral lease", "appointed officials", "rural utah", "transparency"],
+    page: "weber-hive-committee-cib-confirmation.html",
+    status: "live"
+  },
+  {
     id: "alpr-oversight",
     name: "ALPR Oversight",
     short: "ALPR",
