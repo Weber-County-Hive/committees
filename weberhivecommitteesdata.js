@@ -70,6 +70,18 @@ const COMMITTEES = [
     status: "live"
   },
   {
+    id: "economic-development",
+    name: "Economic Development & Workforce Services",
+    short: "EDWS",
+    chambers: "House standing · Senate standing · Joint interim",
+    controls: "Reviews the Inland Port, MIDA and the Point; business incentives and workforce programs",
+    summary: "On Oct. 21, 2026, lawmakers reviewed the Inland Port, MIDA and the Point. The Inland Port's handout listed $5.9 billion and 5,800 jobs, labeled \"projected\" with some contracts possibly unsigned. Who votes on each board, the 2026 data center incentive law, and what we're still checking.",
+    date: "2026-12-18",
+    tags: ["legislature", "inland port", "mida", "data centers", "appointed officials"],
+    page: "weber-hive-committee-economic-development.html",
+    status: "live"
+  },
+  {
     id: "cib-confirmation",
     name: "Senate Economic Development & Workforce Services Confirmation Committee",
     short: "CIB",

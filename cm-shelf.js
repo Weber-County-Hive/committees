@@ -48,6 +48,11 @@ var HBX = {
       "name": "Who Hands Out the Mineral Lease Money (CIB confirmations)"
     },
     {
+      "callNumber": "CM 100.07",
+      "slug": "weber-hive-committee-economic-development",
+      "name": "Economic Development & Workforce Services: Who Checks the Authorities?"
+    },
+    {
       "callNumber": "CM 200.01",
       "slug": "weber-hive-committee-mida-board",
       "name": "MIDA's Board: Seven Seats"
