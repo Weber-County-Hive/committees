@@ -70,6 +70,18 @@ const COMMITTEES = [
     status: "live"
   },
   {
+    id: "political-subdivisions-government-operations",
+    name: "Political Subdivisions & Government Operations",
+    short: "PSGO",
+    chambers: "Two House standing · One Senate standing · Two joint interim",
+    controls: "Cities, counties, special districts and PIDs; elections; public records and open meetings",
+    summary: "17 of 36 members weren't on last year's lists. Eleven filed bills already have an interim committee's yes. S.B. 31 would add steps before you could sue over an open meeting. A draft to change how Weber County is run got 8 yes votes and 5 no, and the motion failed.",
+    date: "2026-12-25",
+    tags: ["legislature", "counties", "elections", "public records", "transparency"],
+    page: "weber-hive-committee-political-subdivisions-government-operations.html",
+    status: "live"
+  },
+  {
     id: "revenue-taxation",
     name: "Revenue & Taxation",
     short: "TAX",

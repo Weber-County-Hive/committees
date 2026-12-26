@@ -58,6 +58,11 @@ var HBX = {
       "name": "Revenue & Taxation: Who Writes the Tax Rules?"
     },
     {
+      "callNumber": "CM 100.09",
+      "slug": "weber-hive-committee-political-subdivisions-government-operations",
+      "name": "Political Subdivisions & Government Operations: Who Sets the Rules for Cities, Counties and Elections?"
+    },
+    {
       "callNumber": "CM 200.01",
       "slug": "weber-hive-committee-mida-board",
       "name": "MIDA's Board: Seven Seats"
