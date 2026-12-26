@@ -3,244 +3,427 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Board Wave, 2023–2026 | The Weber County Hive</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>15 Boards You Never Voted On — Weber County Hive</title>
+<meta name="description" content="Since 2023, Utah lawmakers created boards over water, energy, housing loans, public money and your data. Voters fill none of the seats. See who does.">
+<link rel="canonical" href="https://weber-county-hive.github.io/committees/weber-hive-committee-board-rubric.html">
+<meta property="og:type" content="article"><meta property="og:title" content="15 Boards You Never Voted On"><meta property="og:description" content="Since 2023, Utah lawmakers created boards over water, energy, housing loans, public money and your data. Voters fill none of the seats. See who does."><meta property="og:url" content="https://weber-county-hive.github.io/committees/weber-hive-committee-board-rubric.html"><meta property="og:image" content="https://weber-county-hive.github.io/committees/hive-boards-15-never-voted-dec-2026.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500;0,700;0,900;1,600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --ink:#1e2a22;
-    --ink-soft:#3A4A54;
+    --ink-soft:#2c3a30;
     --paper:#ffffff;
     --paper-card:#f5f7f5;
-    --rule:#d5dcd6;
-    --help:#3F6844;
-    --help-bg:#E3EBDE;
-    --harm:#8C2F2F;
-    --harm-bg:#F3E1DD;
-    --mixed:#966423;
-    --mixed-bg:#F0E5D1;
-    --unstarted:#6B675E;
-    --unstarted-bg:#eef1ee;
-    --max:80ch;
+    --paper-line:#d5dcd6;
+    --water:#2c6e76;
+    --water-soft:#e2eeee;
+    --mineral:#a6552e;
+    --mineral-soft:#f3e3d6;
+    --energy:#b6842a;
+    --energy-soft:#f6ecd6;
+    --ag:#5b6b32;
+    --ag-soft:#e9ecdc;
+    --help:#4c6b3c;
+    --help-soft:#e5ecdb;
+    --harm:#a13f2c;
+    --harm-soft:#f4ded7;
+    --mixed:#b6842a;
+    --mixed-soft:#f6ecd6;
+    --dead:#6b6255;
+    --dead-soft:#eef1ee;
   }
   *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
   body{
     margin:0;
     background:var(--paper);
     color:var(--ink);
-    font-family:'Inter',sans-serif;
-    line-height:1.55;
+    font-family:'Spectral',serif;
+    font-size:17px;
+    line-height:1.6;
   }
-  h1,h2,h3,.display{
-    font-family:'Fraunces',serif;
-    font-weight:600;
-    letter-spacing:-0.01em;
-    color:var(--ink);
-  }
-  a{color:var(--ink);}
   .wrap{max-width:920px;margin:0 auto;padding:0 24px;}
+  h1,h2,h3,h4{font-family:'Bitter',serif;margin:0 0 .4em;line-height:1.15;}
+  a{color:var(--water);}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:.72rem;
+    color:var(--ink-soft);
+    opacity:.75;
+  }
 
-  header.band{
+  /* ===== HERO ===== */
+  header.hero{
+    background:
+      linear-gradient(180deg, rgba(30,42,34,.94), rgba(30,42,34,.86)),
+      repeating-linear-gradient(0deg, transparent 0 38px, rgba(236,229,209,.05) 38px 39px);
+    color:var(--paper-card);
+    padding:64px 0 46px;
+    border-bottom:6px solid var(--mineral);
+  }
+  header.hero .wrap{position:relative;}
+  header.hero .eyebrow{color:var(--energy-soft);opacity:.85;}
+  header.hero h1{
+    font-size:clamp(2rem,5vw,3.1rem);
+    font-weight:900;
+    margin-top:.3em;
+    max-width:11.5ch;
+  }
+  header.hero .dek{
+    font-size:1.1rem;
+    max-width:56ch;
+    color:#dfe6da;
+    margin-top:1em;
+  }
+  header.hero .stamp-row{
+    margin-top:2em;
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+  }
+  .stamp{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:.72rem;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    border:1.5px solid currentColor;
+    padding:5px 10px;
+    border-radius:2px;
+  }
+  .stamp.water{color:#9fd4d8;}
+  .stamp.mineral{color:#e3ac8b;}
+  .stamp.energy{color:#e9cd8e;}
+
+  nav.jump{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:2.2em;
+  }
+  nav.jump button{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:.74rem;
+    letter-spacing:.03em;
+    background:rgba(247,242,228,.08);
+    border:1px solid rgba(247,242,228,.35);
+    color:var(--paper-card);
+    padding:8px 12px;
+    border-radius:3px;
+    cursor:pointer;
+    transition:background .15s ease;
+  }
+  nav.jump button:hover,nav.jump button:focus-visible{background:rgba(247,242,228,.22);}
+
+  /* ===== SECTIONS ===== */
+  section{padding:52px 0;}
+  section.alt{background:var(--paper-card);border-top:1px solid var(--paper-line);border-bottom:1px solid var(--paper-line);}
+  .section-head{margin-bottom:1.6em;}
+  .section-head h2{font-size:clamp(1.5rem,3.4vw,2rem);}
+  .section-head .eyebrow{margin-bottom:.5em;display:block;}
+
+  /* Beginner box */
+  .beginner{
+    background:var(--paper-card);
+    border:1.5px solid var(--paper-line);
+    border-left:6px solid var(--water);
+    border-radius:4px;
+    padding:22px 24px;
+    margin:1.2em 0 2em;
+  }
+  .beginner h3{font-size:1.05rem;color:var(--water);}
+  .beginner p:last-child{margin-bottom:0;}
+
+  /* Standing vs interim compare */
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:1.6em 0;}
+  @media (max-width:640px){.compare{grid-template-columns:1fr;}}
+  .compare-card{
+    background:var(--paper-card);
+    border:1.5px solid var(--paper-line);
+    border-radius:6px;
+    padding:20px 22px;
+  }
+  .compare-card h4{
+    font-family:'IBM Plex Mono',monospace;
+    text-transform:uppercase;
+    font-size:.8rem;
+    letter-spacing:.06em;
+  }
+  .compare-card.standing{border-top:5px solid var(--mineral);}
+  .compare-card.interim{border-top:5px solid var(--water);}
+  .compare-card ul{margin:.6em 0 0;padding-left:1.1em;}
+  .compare-card li{margin-bottom:.4em;}
+
+  /* Overlap diagram */
+  .venn-wrap{
+    position:relative;
+    height:420px;
+    margin:2.4em auto 1em;
+    max-width:560px;
+  }
+  .venn-ring{
+    position:absolute;
+    border-radius:50%;
+    display:flex;
+    align-items:flex-start;
+    justify-content:center;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:.68rem;
+    text-transform:uppercase;
+    letter-spacing:.05em;
+    padding-top:14px;
+    mix-blend-mode:multiply;
+  }
+  .venn-ring.house{
+    width:330px;height:330px;left:10px;top:20px;
+    background:var(--mineral-soft);
+    border:2px solid var(--mineral);
+    color:var(--mineral);
+  }
+  .venn-ring.senate{
+    width:330px;height:330px;right:10px;top:20px;
+    background:var(--water-soft);
+    border:2px solid var(--water);
+    color:var(--water);
+  }
+  .venn-ring.interim{
+    width:300px;height:300px;left:50%;top:100px;transform:translateX(-50%);
+    background:var(--energy-soft);
+    border:2px solid var(--energy);
+    color:var(--energy);
+    align-items:flex-end;
+    padding-bottom:14px;
+    padding-top:0;
+  }
+  .venn-tags{
+    position:absolute;inset:0;
+  }
+  .tag{
+    position:absolute;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:.7rem;
     background:var(--ink);
     color:var(--paper-card);
-    padding:64px 0 48px;
-    border-bottom:6px solid var(--mixed);
-  }
-  header.band .kicker{
-    font-size:0.95rem;
-    color:#C9B98A;
-    margin:0 0 14px;
-    font-weight:500;
-  }
-  header.band h1{
-    font-size:clamp(2.1rem,5vw,3.2rem);
-    line-height:1.06;
-    margin:0 0 20px;
-    color:#f5f7f5;
-  }
-  header.band p.dek{
-    font-size:1.15rem;
-    color:#d5dcd6;
-    max-width:62ch;
-    margin:0;
-  }
-
-  nav.crumbs{
-    font-size:0.9rem;
-    padding:14px 0;
-    color:var(--ink-soft);
-    border-bottom:1px solid var(--rule);
-  }
-  nav.crumbs a{text-decoration:none;border-bottom:1px solid var(--rule);}
-
-  section{padding:52px 0;}
-  section + section{border-top:1px solid var(--rule);}
-
-  section > h2{
-    font-size:1.7rem;
-    margin:0 0 8px;
-  }
-  section > p.lead{
-    max-width:var(--max);
-    color:var(--ink-soft);
-    font-size:1.02rem;
-    margin:0 0 32px;
-  }
-
-  /* Methodology strip */
-  .method-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
-    gap:1px;
-    background:var(--rule);
-    border:1px solid var(--rule);
-  }
-  .method-grid div{
-    background:var(--paper-card);
-    padding:16px 18px;
-  }
-  .method-grid .num{
-    font-family:'Fraunces',serif;
-    font-size:1.5rem;
-    font-weight:600;
-    color:var(--mixed);
-    display:block;
-  }
-  .method-grid .label{
-    font-size:0.88rem;
-    color:var(--ink-soft);
-  }
-
-  /* Board status table */
-  .board-list{border-top:1px solid var(--rule);}
-  .board-row{
-    display:grid;
-    grid-template-columns:1fr auto;
-    gap:16px;
-    align-items:start;
-    padding:20px 0;
-    border-bottom:1px solid var(--rule);
-  }
-  .board-row .name{
-    font-family:'Fraunces',serif;
-    font-size:1.15rem;
-    font-weight:600;
-    margin:0 0 4px;
-  }
-  .board-row .meta{
-    font-size:0.9rem;
-    color:var(--ink-soft);
-  }
-  .badge{
-    display:inline-block;
-    font-size:0.78rem;
-    font-weight:600;
-    padding:5px 11px;
-    border-radius:2px;
+    padding:3px 7px;
+    border-radius:3px;
     white-space:nowrap;
+    box-shadow:0 2px 4px rgba(0,0,0,.18);
+  }
+  .tag.overlap{background:var(--harm);}
+  .venn-caption{
     text-align:center;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:.78rem;
+    color:var(--ink-soft);
+    max-width:44ch;
+    margin:.4em auto 0;
   }
-  .badge.scored{background:var(--harm-bg);color:var(--harm);}
-  .badge.partial{background:var(--mixed-bg);color:var(--mixed);}
-  .badge.unstarted{background:var(--unstarted-bg);color:var(--unstarted);}
-  .score-tag{
-    font-family:'Fraunces',serif;
-    font-weight:600;
-    font-size:0.95rem;
-    margin-top:6px;
-    display:block;
-  }
-  .score-tag.harm{color:var(--harm);}
 
-  /* Scored board detail cards */
-  .scorecard{
-    background:var(--paper-card);
-    border:1px solid var(--rule);
-    padding:26px 28px;
-    margin-bottom:24px;
-  }
-  .scorecard h3{
-    font-size:1.25rem;
-    margin:0 0 4px;
-  }
-  .scorecard .net{
-    font-size:0.95rem;
-    color:var(--harm);
-    font-weight:600;
-    margin:0 0 18px;
-  }
-  .dim-table{width:100%;border-collapse:collapse;font-size:0.92rem;}
-  .dim-table th{
+  /* Roster table */
+  .roster{width:100%;border-collapse:collapse;margin-top:1.6em;font-size:.94rem;}
+  .roster th{
+    font-family:'IBM Plex Mono',monospace;
+    text-transform:uppercase;
+    font-size:.68rem;
+    letter-spacing:.06em;
     text-align:left;
-    font-weight:600;
+    padding:8px 10px;
+    border-bottom:2px solid var(--ink);
     color:var(--ink-soft);
-    border-bottom:1px solid var(--rule);
-    padding:6px 8px 6px 0;
-    font-size:0.82rem;
   }
-  .dim-table td{
-    padding:8px 8px 8px 0;
-    border-bottom:1px solid var(--rule);
-    vertical-align:top;
+  .roster td{padding:9px 10px;border-bottom:1px solid var(--paper-line);vertical-align:top;}
+  .roster tr:hover td{background:var(--paper-card);}
+  .flag{
+    display:inline-block;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:.62rem;
+    text-transform:uppercase;
+    letter-spacing:.04em;
+    background:var(--harm-soft);
+    color:var(--harm);
+    padding:2px 6px;
+    border-radius:3px;
+    margin-left:6px;
   }
-  .dim-table td.numcell{white-space:nowrap;font-family:'Fraunces',serif;font-weight:600;}
 
-  /* Bill scoring section (environmental capture sequence) */
-  .bill-timeline{border-left:3px solid var(--mixed);margin-left:6px;}
-  .bill{
-    position:relative;
-    padding:4px 0 34px 28px;
+  /* Rubric legend */
+  .legend-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:1.4em;}
+  @media (max-width:760px){.legend-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:460px){.legend-grid{grid-template-columns:1fr;}}
+  .legend-item{
+    border-radius:5px;
+    padding:14px 14px 16px;
+    font-size:.86rem;
   }
-  .bill::before{
-    content:"";
-    position:absolute;
-    left:-9px;
-    top:6px;
-    width:14px;height:14px;
-    border-radius:50%;
-    background:var(--paper);
-    border:3px solid var(--mixed);
+  .legend-item .dot{
+    display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;
+    vertical-align:middle;
   }
-  .bill.harm::before{border-color:var(--harm);}
-  .bill.help::before{border-color:var(--help);}
-  .bill .year{
-    font-family:'Fraunces',serif;
-    font-size:1.05rem;
-    font-weight:600;
-    color:var(--ink);
+  .legend-item h5{
+    font-family:'IBM Plex Mono',monospace;
+    text-transform:uppercase;
+    font-size:.72rem;
+    letter-spacing:.05em;
+    margin:0 0 .4em;
+    display:flex;align-items:center;
   }
-  .bill .cite{
-    font-size:0.88rem;
+  .legend-item.help{background:var(--help-soft);}
+  .legend-item.help .dot{background:var(--help);}
+  .legend-item.mixed{background:var(--mixed-soft);}
+  .legend-item.mixed .dot{background:var(--mixed);}
+  .legend-item.harm{background:var(--harm-soft);}
+  .legend-item.harm .dot{background:var(--harm);}
+  .legend-item.dead{background:var(--dead-soft);}
+  .legend-item.dead .dot{background:var(--dead);}
+  .dims{
+    margin-top:1.4em;
+    font-size:.88rem;
     color:var(--ink-soft);
-    margin:2px 0 10px;
   }
-  .bill p{margin:0 0 10px;max-width:var(--max);font-size:0.98rem;}
-  .verdict-line{
-    display:inline-flex;
-    align-items:center;
-    gap:8px;
-    font-size:0.85rem;
+  .dims .mono{opacity:.9;}
+
+  /* Bill case files */
+  .case{
+    background:var(--paper-card);
+    border:1.5px solid var(--paper-line);
+    border-radius:6px;
+    margin-bottom:26px;
+    overflow:hidden;
+  }
+  .case-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:16px;
+    padding:20px 24px 14px;
+    border-bottom:1px dashed var(--paper-line);
+  }
+  .case-head h3{font-size:1.15rem;margin-bottom:.15em;}
+  .case-head .bill-meta{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:.76rem;
+    color:var(--ink-soft);
+  }
+  .verdict{
+    flex-shrink:0;
+    font-family:'IBM Plex Mono',monospace;
+    text-transform:uppercase;
+    font-size:.72rem;
+    letter-spacing:.06em;
+    padding:7px 12px;
+    border-radius:20px;
+    white-space:nowrap;
     font-weight:600;
-    padding:4px 10px;
-    border-radius:2px;
   }
-  .verdict-line.harm{background:var(--harm-bg);color:var(--harm);}
-  .verdict-line.help{background:var(--help-bg);color:var(--help);}
-  .verdict-line.mixed{background:var(--mixed-bg);color:var(--mixed);}
+  .verdict.help{background:var(--help-soft);color:var(--help);border:1px solid var(--help);}
+  .verdict.mixed{background:var(--mixed-soft);color:var(--mixed);border:1px solid var(--mixed);}
+  .verdict.harm{background:var(--harm-soft);color:var(--harm);border:1px solid var(--harm);}
+  .verdict.dead{background:var(--dead-soft);color:var(--dead);border:1px solid var(--dead);}
+  .case-body{padding:16px 24px 22px;}
+  .case-body p{margin:0 0 .9em;}
+  .case-body p:last-child{margin-bottom:0;}
+  .why{
+    display:grid;
+    gap:8px;
+    margin:.8em 0 0;
+  }
+  .why-row{
+    display:grid;
+    grid-template-columns:150px 1fr;
+    gap:10px;
+    font-size:.88rem;
+    padding:8px 10px;
+    border-radius:4px;
+    background:var(--paper);
+  }
+  @media (max-width:560px){.why-row{grid-template-columns:1fr;}}
+  .why-row .dim{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:.7rem;
+    text-transform:uppercase;
+    letter-spacing:.04em;
+    color:var(--ink-soft);
+  }
+  .sponsors{
+    font-size:.82rem;
+    color:var(--ink-soft);
+    margin-top:.6em;
+  }
+  .sponsors b{color:var(--ink);}
+
+  /* Tally */
+  .tally{
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+    margin:1.6em 0;
+  }
+  .tally-item{
+    flex:1;
+    min-width:120px;
+    text-align:center;
+    padding:18px 10px;
+    border-radius:6px;
+    font-family:'IBM Plex Mono',monospace;
+  }
+  .tally-item .n{font-size:2rem;font-weight:600;display:block;}
+  .tally-item .l{font-size:.7rem;text-transform:uppercase;letter-spacing:.05em;opacity:.85;}
+  .tally-item.help{background:var(--help-soft);color:var(--help);}
+  .tally-item.mixed{background:var(--mixed-soft);color:var(--mixed);}
+  .tally-item.harm{background:var(--harm-soft);color:var(--harm);}
+  .tally-item.dead{background:var(--dead-soft);color:var(--dead);}
+
+  /* Gap callout */
+  .gap-box{
+    background:var(--ink);
+    color:var(--paper-card);
+    border-radius:6px;
+    padding:26px 26px 22px;
+    margin:1.6em 0;
+  }
+  .gap-box h3{color:var(--energy-soft);font-size:1.05rem;}
+  .gap-box .mono{color:#c9d6c3;font-size:.86rem;}
+  .gap-box p{margin:.8em 0;}
+  .gap-steps{
+    display:grid;
+    gap:6px;
+    margin-top:1em;
+    font-size:.9rem;
+  }
+  .gap-steps div{
+    padding:8px 12px;
+    background:rgba(247,242,228,.06);
+    border-left:3px solid var(--harm);
+    border-radius:3px;
+  }
+
+  details.q{
+    background:var(--paper-card);
+    border:1px solid var(--paper-line);
+    border-radius:5px;
+    padding:12px 16px;
+    margin-bottom:10px;
+  }
+  details.q summary{
+    cursor:pointer;
+    font-family:'Bitter',serif;
+    font-weight:600;
+    font-size:.98rem;
+  }
+  details.q p{margin:.7em 0 0;font-size:.93rem;}
 
   footer{
-    padding:36px 0 60px;
-    font-size:0.85rem;
-    color:var(--ink-soft);
+    background:var(--ink);
+    color:#c9d6c3;
+    padding:36px 0 44px;
+    font-size:.84rem;
   }
-  footer a{text-decoration:none;border-bottom:1px solid var(--rule);margin-right:16px;}
-
-  @media (max-width:640px){
-    header.band{padding:44px 0 36px;}
-    .board-row{grid-template-columns:1fr;}
-    .board-row .badge-wrap{text-align:left;margin-top:6px;}
-  }
+  footer a{color:var(--energy-soft);}
+  footer .brand{font-family:'Bitter',serif;font-weight:700;color:var(--paper-card);font-size:1.05rem;}
+  footer .fine{opacity:.75;margin-top:1.2em;line-height:1.6;}
 .hbx-top{margin:0}
 .hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px}
 .hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}
@@ -293,228 +476,187 @@ details li,details p,td,.flip-back,.flip-card-back,.card p,.why-row,.gap-steps d
 .hbx-shelfwrap+.hb-foot{margin-top:0}
 .hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
 </style>
+<link rel="stylesheet" href="https://weber-county-hive.github.io/-weber-county-hive-index/hive-look.css">
+<style>
+/* Hive look, Dec. 2026: navy, gold, white */
+:root{--ink:#14213D;--ink-soft:#3A4358;--paper:#fff;--paper-card:#F7F8FB;--paper-line:#D5DAE5;--water:#1F4E8C;--water-soft:#E6EDF7;--mineral:#A9822F;--mineral-soft:#F6EFDC;--energy:#A9822F;--energy-soft:#F6EFDC}
+body{font-size:19px}
+header.hero{background:#14213D;border-bottom:6px solid #A9822F;padding:44px 0 34px;color:#fff}
+header.hero h1{max-width:22ch;color:#fff;font-size:clamp(2rem,4.6vw,3rem)}
+header.hero .dek{color:#E8ECF5;font-size:1.18rem;max-width:62ch}
+header.hero .eyebrow,header.hero .eyebrow a{color:#E3C476!important;opacity:1}
+.eyebrow{font-size:15px!important;color:#6B531A;opacity:1}
+.bar{position:sticky;top:0;z-index:40;background:#14213D;border-bottom:3px solid #A9822F;padding:8px 14px}
+.bar div{max-width:1000px;margin:0 auto;display:flex;gap:8px;overflow-x:auto}
+.bar a{flex:none;color:#fff;text-decoration:none;font:700 16px Arial,sans-serif;border:1.5px solid #5C6B8C;border-radius:6px;padding:9px 12px;white-space:nowrap}
+.bar a.on{background:#D9B45A;color:#14213D;border-color:#D9B45A}
+section{padding:42px 0;scroll-margin-top:62px}
+.key{background:#F6EFDC;border-left:7px solid #A9822F;border-radius:6px;padding:18px 22px;margin:1.2em 0}
+.key p{margin:.3em 0}
+figure{margin:24px 0}figure>img{width:100%;border-radius:10px;display:block}
+figcaption{font-size:17px;color:#3A4358;margin-top:8px}
+table.t{width:100%;border-collapse:collapse;font-size:17px;margin:14px 0}
+table.t th{background:#14213D;color:#fff;text-align:left;padding:10px;font:700 16px Arial,sans-serif}
+table.t td{padding:10px;border-bottom:1px solid #D5DAE5;vertical-align:top}
+.scroll{overflow-x:auto}
+.new{background:#14213D;color:#fff;border-radius:4px;padding:2px 8px;font:700 14px Arial,sans-serif;white-space:nowrap}
+.back{background:#E6EDF7;color:#14213D;border-radius:4px;padding:2px 8px;font:700 14px Arial,sans-serif;white-space:nowrap}
+.wb{background:#D9B45A;color:#14213D;border-radius:4px;padding:2px 8px;font:700 14px Arial,sans-serif;white-space:nowrap}
+.mapbox{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:760px){.mapbox{grid-template-columns:minmax(0,1fr)}}
+.mapbox svg{width:100%;height:auto;max-height:640px}
+.mapbox path{stroke:#fff;stroke-width:1.5;cursor:pointer}.mapbox path:focus,.mapbox path.sel{stroke:#A9822F;stroke-width:4;outline:none}
+.mapbox text{font:700 15px Arial,sans-serif;pointer-events:none;text-anchor:middle}
+.read{background:#F7F8FB;border:2px solid #14213D;border-radius:8px;padding:16px 18px}
+.read b.big{display:block;font:700 44px/1.1 Bitter,serif;color:#14213D}
+.hb{display:grid;grid-template-columns:118px 1fr 64px;gap:10px;align-items:center;margin:9px 0;font:700 17px Arial,sans-serif}
+.hb i{display:block;height:30px;background:#5F7396;border-radius:4px}.hb.w i{background:#A9822F}.hb span:last-child{font-size:20px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.filters button{font:700 16px Arial,sans-serif;padding:10px 14px;border:2px solid #14213D;background:#fff;color:#14213D;border-radius:6px;cursor:pointer}.filters button[aria-pressed=true]{background:#14213D;color:#fff}
+.bill{border:1.5px solid #D5DAE5;border-left:7px solid #5F7396;border-radius:8px;padding:16px 20px;margin:14px 0;background:#fff}.bill.rec{border-left-color:#A9822F}
+.bill h3{font-size:1.2rem;margin:0 0 4px}.bill .meta{font:700 15px/1.5 Arial,sans-serif;color:#3A4358;margin:0 0 8px;font-size:16px!important}
+.bill p{margin:.4em 0}
+.tl{list-style:none;padding:0;margin:0;border-left:5px solid #14213D}.tl li{padding:4px 0 16px 22px;position:relative}.tl li:before{content:"";position:absolute;left:-12px;top:10px;width:19px;height:19px;border-radius:50%;background:#D9B45A;border:3px solid #14213D;box-sizing:border-box}.tl b{display:block;color:#14213D}
+.calc{background:#E6EDF7;border-radius:8px;padding:18px 20px;margin:18px 0}.calc label{display:block;font:700 17px Arial,sans-serif;margin:10px 0 4px}.calc input{font-size:20px;padding:10px;border:2px solid #14213D;border-radius:6px;width:100%;max-width:280px;box-sizing:border-box}.calc output{display:block;margin-top:14px;font-weight:600;font-size:20px}
+details.q{margin:12px 0}details.q summary{font-size:19px}
+.qs li{margin-bottom:14px}
+.hbx-slim{background:#14213D!important}
+.fw h4{font:700 21px Arial,sans-serif;margin:18px 0 10px}.fl{display:flex;align-items:stretch}.fb{flex:1;background:#E6EDF7;border:3px solid #14213D;border-radius:10px;padding:14px 16px;font:18px/1.35 Arial,sans-serif}.fb b{display:block;font-size:20px;margin-bottom:4px}.fb.dk{background:#14213D;color:#fff}.fb.ds{background:#fff;border:4px dashed #A9822F}.fa{flex:0 0 44px;position:relative}.fa:before{content:"\2192";position:absolute;inset:0;display:grid;place-items:center;font:700 34px Arial,sans-serif;color:#14213D}.fa.no:before{content:"\2715";color:#8A6A1F;font-size:26px}
+@media(max-width:700px){.fl{flex-direction:column}.fa{flex-basis:40px}.fa:before{content:"\2193"}}
+.grade{font:700 24px Bitter,serif;text-align:center;white-space:nowrap}
+@media(max-width:600px){section{padding:30px 0}.hb{grid-template-columns:92px 1fr 44px}.wrap{padding:0 18px}}
+@media(max-width:600px){.grade{font-size:17px;white-space:normal;padding:10px 4px!important}}
+@media print{.bar{position:static}}
+</style>
 </head>
 <body>
-<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="https://weber-county-hive.github.io/-weber-county-hive-index/hive-bee-mark.png" alt="Weber County Hive bee mark"><span><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span></span></a></div>
 <div class="hbx-slim"><span>committees · CM 000.02</span><span><a href="index.html">← Committees Board</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
+<header class="hero"><div class="wrap">
+<span class="eyebrow"><a href="index.html">← All committees</a> &nbsp;·&nbsp; The Board Wave, 2023–2026</span>
+<h1>15 Boards You Never Voted On</h1>
+<p class="dek">Since 2023, Utah lawmakers have created boards that decide or advise on water, energy, public money, housing loans and your data. Voters don't fill a single seat on them. Here is who does, what each board can do, and which ones you can watch.</p>
+<p class="hbx-dates" style="color:#E8ECF5;font-size:16px">Posted Aug. 30, 2026 &middot; Rebuilt and corrected Dec. 2026 &middot; Bills checked Dec. 25, 2026 &middot; <a href="#fixes" style="color:#E3C476">What we corrected</a></p>
+</div></header>
+<nav class="bar" aria-label="Sections of this page"><div><a href="#short">1. The short version</a><a href="#boards">2. The 15 boards</a><a href="#picks">3. Who picks</a><a href="#watch">4. Can you watch?</a><a href="#sponsors">5. Sponsors with seats</a><a href="#when">6. Timeline</a><a href="#scores">7. Scores</a><a href="#air">8. Air quality</a><a href="#views">9. Three perspectives</a><a href="#ask">10. Questions to ask</a><a href="#fixes">11. What we corrected</a></div></nav>
+<section id="short"><div class="wrap"><div class="section-head"><span class="eyebrow">1 · New to this?</span><h2>How a board gets its power</h2></div>
 
-<header class="band">
-  <div class="wrap">
-    <p class="kicker">Committees &amp; Boards — The Weber County Hive</p>
-    <h1>The Board Wave, 2023–2026</h1>
-    <p class="dek">Utah created or restructured at least nine advisory boards and commissions in the last four legislative sessions. This page tracks each one against a seven-dimension accountability rubric, and follows one thread — air quality — through the specific bills that built and then narrowed its enforcement.</p>
-    <p class="hbx-dates" style="color:#d7e2d9">Posted Aug. 30, 2026 &middot; Page look updated Nov. 2, 2026</p>
-  </div>
-</header>
-
-<nav class="crumbs">
-  <div class="wrap">
-    <a href="index.html">Committees index</a>
-  </div>
-</nav>
-
-<section id="methodology">
-  <div class="wrap">
-    <h2>How boards are scored</h2>
-    <p class="lead">Every board is checked against seven dimensions — transparency, enforcement power, conflict-of-interest safeguards, appointment accountability, public participation, structural independence, and mandate specificity. Each dimension nets a help or harm score; the totals below are the sum across all seven.</p>
-    <div class="method-grid">
-      <div><span class="num">9</span><span class="label">boards tracked, 2023–2026</span></div>
-      <div><span class="num">2</span><span class="label">fully scored</span></div>
-      <div><span class="num">2</span><span class="label">partially mapped</span></div>
-      <div><span class="num">5</span><span class="label">not yet started</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="status">
-  <div class="wrap">
-    <h2>Status, board by board</h2>
-    <p class="lead">Ranked by how far the research has gone — fully scored first, then partially mapped, then unstarted.</p>
-
-    <div class="board-list">
-
-      <div class="board-row">
-        <div>
-          <p class="name">Prosecutor Conduct Commission</p>
-          <p class="meta">S.B. 318 (2025) — reviews misconduct allegations against county and municipal prosecutors</p>
-        </div>
-        <div class="badge-wrap">
-          <span class="badge scored">Scored</span>
-          <span class="score-tag harm">Net &minus;16</span>
-        </div>
-      </div>
-
-      <div class="board-row">
-        <div>
-          <p class="name">Utah Privacy Governing Board</p>
-          <p class="meta">S.B. 231 / H.B. 444 (2023–2025) — oversees the Office of Data Privacy and approves Privacy Commission agendas</p>
-        </div>
-        <div class="badge-wrap">
-          <span class="badge scored">Scored</span>
-          <span class="score-tag harm">Structural capture documented</span>
-        </div>
-      </div>
-
-      <div class="board-row">
-        <div>
-          <p class="name">Land Conservation Board</p>
-          <p class="meta">H.B. 62 (2024); membership appointed May 2026</p>
-        </div>
-        <div class="badge-wrap"><span class="badge partial">Partially mapped</span></div>
-      </div>
-
-      <div class="board-row">
-        <div>
-          <p class="name">Federalism Commission</p>
-          <p class="meta">H.B. 170 (2022), expanded 2023–2026 — HB379, HB488, SB198</p>
-        </div>
-        <div class="badge-wrap"><span class="badge partial">Partially mapped</span></div>
-      </div>
-
-      <div class="board-row">
-        <div>
-          <p class="name">Utah Energy Council</p>
-          <p class="meta">H.B. 514 (2026) — expanded scope, energy infrastructure financing powers</p>
-        </div>
-        <div class="badge-wrap"><span class="badge unstarted">Not started</span></div>
-      </div>
-
-      <div class="board-row">
-        <div>
-          <p class="name">Critical Minerals Council</p>
-          <p class="meta">S.B. 254 (2026) — state mineral-extraction strategy</p>
-        </div>
-        <div class="badge-wrap"><span class="badge unstarted">Not started</span></div>
-      </div>
-
-      <div class="board-row">
-        <div>
-          <p class="name">Economic Development Coordinating Council</p>
-          <p class="meta">H.B. 475 (2026) — statewide business recruitment and workforce alignment</p>
-        </div>
-        <div class="badge-wrap"><span class="badge unstarted">Not started</span></div>
-      </div>
-
-      <div class="board-row">
-        <div>
-          <p class="name">Medicaid Inspector General Advisory Board</p>
-          <p class="meta">S.B. 147 (2026)</p>
-        </div>
-        <div class="badge-wrap"><span class="badge unstarted">Not started</span></div>
-      </div>
-
-      <div class="board-row">
-        <div>
-          <p class="name">Cybersecurity Commission</p>
-          <p class="meta">S.B. 123 (2026) — expanded mandate</p>
-        </div>
-        <div class="badge-wrap"><span class="badge unstarted">Not started</span></div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section id="scored-detail">
-  <div class="wrap">
-    <h2>The two full scores</h2>
-
-    <div class="scorecard">
-      <h3>Prosecutor Conduct Commission</h3>
-      <p class="net">Net score: &minus;16 of a possible +21 — verdict: harmful</p>
-      <table class="dim-table">
-        <thead><tr><th>Dimension</th><th>Net</th><th>Why</th></tr></thead>
-        <tbody>
-          <tr><td>Transparency</td><td class="numcell">&minus;3</td><td>Complaint records and investigations are closed under a GRAMA exemption written into the bill itself.</td></tr>
-          <tr><td>Enforcement power</td><td class="numcell">&minus;3</td><td>No authority to discipline; findings are referred to the State Bar's own closed process.</td></tr>
-          <tr><td>Conflicts of interest</td><td class="numcell">&minus;3</td><td>Commission includes current and former prosecutors; the executive director spent two decades as a prosecutor before taking the role.</td></tr>
-          <tr><td>Appointment accountability</td><td class="numcell">&minus;1</td><td>Senate confirmation required, but no record of contested hearings.</td></tr>
-          <tr><td>Public participation</td><td class="numcell">&minus;3</td><td>Complaints must show a "clear and unambiguous" violation to be investigated at all.</td></tr>
-          <tr><td>Structural independence</td><td class="numcell">&minus;1</td><td>Housed inside the Commission on Criminal and Juvenile Justice, itself a criminal-justice coordinating body.</td></tr>
-          <tr><td>Mandate specificity</td><td class="numcell">&minus;2</td><td>No statutory examples of misconduct; investigation is discretionary.</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="scorecard">
-      <h3>Utah Privacy Governing Board</h3>
-      <p class="net">Not run through the numeric rubric yet — documented as a structural capture pattern</p>
-      <p style="max-width:var(--max);font-size:0.95rem;color:var(--ink-soft);margin:0;">Five members oversee the Office of Data Privacy and approve every agenda item for the 14-member Privacy Commission below it. Sen. Kirk Cullimore — the law's own legislative sponsor — sits on the board that approves how his law is implemented. A full seven-dimension score hasn't been run yet; this is filed as ready to write once that scoring pass is done.</p>
-    </div>
-  </div>
-</section>
-
-<section id="air-quality">
-  <div class="wrap">
-    <h2>One thread followed bill by bill: air quality, 2017–2029</h2>
-    <p class="lead">Not a board itself, but the same four-part pattern — weaken enforcement, redirect funding, loosen standards, let the underlying law expire — that the board wave repeats elsewhere. Six pieces of legislation, one sponsor common to three of them.</p>
-
-    <div class="bill-timeline">
-
-      <div class="bill help">
-        <p class="year">2017 &middot; H.B. 392</p>
-        <p class="cite">Sponsors: Rep. Timothy Hawkes, Sen. Todd Weiler &middot; signed March 20, 2017</p>
-        <p>Created the Air Quality Policy Advisory Board — ten voting seats split between legislators, industry, an academic, and a non-industry NGO representative, tasked with recommending legislation based on "best available science." Passed 72&ndash;0&ndash;3 in the House.</p>
-        <span class="verdict-line help">Help — built a science-based, multi-stakeholder review body</span>
-      </div>
-
-      <div class="bill harm">
-        <p class="year">2024 &middot; H.B. 373</p>
-        <p class="cite">Sponsors: Rep. Casey Snider, Sen. Scott Sandall &middot; signed March 13, 2024</p>
-        <p>Repealed the board H.B. 392 created seven years earlier. Pollution-control rulemaking moved to the Board of Oil, Gas, and Mining. In its place: an "informal working group" whose industry members are picked jointly by the Senate President and Speaker. Passed 65&ndash;2&ndash;8 — tighter than 2017's near-unanimous vote.</p>
-        <span class="verdict-line harm">Harm — enforcement authority moved to an industry-facing board</span>
-      </div>
-
-      <div class="bill harm">
-        <p class="year">2024 &middot; Chapter 25 (same session)</p>
-        <p class="cite">Amends 51&#8209;9&#8209;306, deposit of severance tax revenue</p>
-        <p>Routes oil, gas, and mining severance tax revenue directly into segregated, nonlapsing restricted accounts that fund the agencies regulating those same industries — outside the General Fund's annual budget review.</p>
-        <span class="verdict-line harm">Harm — regulator funding decoupled from ordinary legislative oversight</span>
-      </div>
-
-      <div class="bill harm">
-        <p class="year">2025 &middot; Chapter 264</p>
-        <p class="cite">Amends 19&#8209;2a&#8209;107, halogen point-source emissions</p>
-        <p>Made the Division of Air Quality's authority over major halogen sources (magnesium smelting) discretionary throughout — "may," not "shall" — including the timeline for compliance and whether a proposed alternative counts as equivalent control. Reports annually to an interim committee rather than the full Legislature.</p>
-        <span class="verdict-line harm">Harm — mandatory standard rewritten as discretionary</span>
-      </div>
-
-      <div class="bill help">
-        <p class="year">2025 &middot; H.B. 420</p>
-        <p class="cite">Chief sponsor: Sen. Kirk Cullimore &middot; signed, effective 2025</p>
-        <p>Gave the Division of Air Quality new authority to regulate halogen emissions generally, citing their role in worsening winter inversions along the Wasatch Front by an estimated 10&ndash;25%. Sits one year after Chapter 264 narrowed halogen enforcement to a discretionary standard for the magnesium-smelting sector specifically.</p>
-        <span class="verdict-line mixed">Open question — genuine tightening, or a new grant of authority layered on the same discretionary "may" framework Chapter 264 built the year before</span>
-      </div>
-
-      <div class="bill harm">
-        <p class="year">2026 &middot; S.B. 12</p>
-        <p class="cite">Sponsor: Sen. Todd Weiler &middot; signed March 23, 2026</p>
-        <p>A comprehensive sunset-extension bill that reviewed and extended more than 30 unrelated programs by ten years apiece. Four foundational environmental statutes — the Air Conservation Act, the Safe Drinking Water Act, the Water Quality Act, and the Solid and Hazardous Waste Act — were reviewed in the same bill and left on their existing track to expire July 1, 2029.</p>
-        <span class="verdict-line harm">Harm — renewal considered and declined, without a repeal vote</span>
-      </div>
-
-    </div>
-
-    <p style="max-width:var(--max);font-size:0.95rem;color:var(--ink-soft);">Sen. Todd Weiler sponsored the board's creation in 2017, its repeal in 2024, and the sunset bill that left the underlying statutes unrenewed in 2026. The open item is H.B. 420 — whether Cullimore's 2025 tightening operates inside the same discretionary structure Chapter 264 built, or genuinely narrows it. That comparison hasn't been run yet.</p>
-  </div>
-</section>
-
-<div class="cm-note">
-  <div class="wrap">
-    <a href="index.html">&larr; Back to committees index</a>
-    <a href="weber-hive-committee-nrae.html">Natural Resources, Agriculture &amp; Environment</a>
-  </div>
-</div>
-<div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
-<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Committees Board</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
-
-<script src="cm-shelf.js?v=1"></script>
-<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<section id="back-in-2027" style="background:#FFFFFF;padding:28px 0"><div class="wrap" style="max-width:1000px;margin:0 auto;padding:0 20px;font-size:18px;color:#14213D">
-<h2 style="font-family:Georgia,serif">Who's back in 2027</h2>
-<p>The legislators named on this page, and where each one stands after the 2026 elections. New terms start in January 2027. Senate leadership names committee members for 2027; seats left open here will be filled when the Senate and House post their 2027 committee lists.</p>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:17px"><thead><tr><th style="text-align:left;padding:8px;background:#14213D;color:#fff">Name</th><th style="text-align:left;padding:8px;background:#14213D;color:#fff">2027</th><th style="text-align:left;padding:8px;background:#14213D;color:#fff">What the record shows</th></tr></thead><tbody><tr><td style="padding:8px;border-bottom:1px solid #D5DCE8;font-weight:700">Sen. Kirk A. Cullimore (R)</td><td style="padding:8px;border-bottom:1px solid #D5DCE8">Leaves Jan. 2027</td><td style="padding:8px;border-bottom:1px solid #D5DCE8">Lost, Senate District 19: Shana Anderson (D) 54.07% (24,859) to Cullimore 45.93% (21,113). Sen. Evan Vickers was then chosen Senate president.</td></tr><tr><td style="padding:8px;border-bottom:1px solid #D5DCE8;font-weight:700">Sen. Todd Weiler (R)</td><td style="padding:8px;border-bottom:1px solid #D5DCE8">Stays</td><td style="padding:8px;border-bottom:1px solid #D5DCE8">Not on the 2026 ballot. Re-elected in 2024; term runs to Jan. 1, 2029.</td></tr></tbody></table></div>
-<p style="font-size:15px">Sources: <a href="https://electionresults.utah.gov/results/public/Utah/elections/General11032026">Lt. Governor's final results, electionresults.utah.gov, as of Dec. 7, 2026</a>; June 23, 2026 primary results (<a href="https://www.ksl.com/article/51538423/stuart-adams-trevor-lee-dan-mccay-lose-reelection-bids-in-utah-legislature">KSL</a>, <a href="https://www.heraldextra.com/news/2026/jun/23/utah-county-primary-maloy-leads-lyman-spencer-kaufusi-ahead-in-county-commission-races/">Daily Herald</a>); filings (<a href="https://www.deseret.com/utah/2026/01/07/heres-whos-running-for-the-utah-legislature-in-2026/">Deseret News, Jan. 7, 2026</a>); Senate leadership (<a href="https://www.ksl.com/article/51644362/new-leaders-emerge-at-utah-capitol-after-election-shakeup">KSL</a>).</p>
+<p>Lawmakers pass a bill. The bill creates a board and says who fills the seats. The board can then plan, advise, lend or spend, depending on the bill.</p>
+<figure><div class="fw"><div class="fl"><div class="fb"><b>You vote</b><span>for lawmakers and the governor</span></div><div class="fa" aria-hidden="true"></div><div class="fb"><b>They pass a bill</b><span>that creates a board</span></div><div class="fa" aria-hidden="true"></div><div class="fb"><b>Leaders fill the seats</b><span>governor, Senate president, House speaker, agencies, industry groups</span></div><div class="fa" aria-hidden="true"></div><div class="fb dk"><b>The board acts</b><span>no public vote on its members</span></div></div></div><figcaption>The path is the same for all 15. Next: a one-minute video, then the boards themselves.</figcaption></figure>
+<figure style="max-width:340px;margin:24px auto"><video controls playsinline preload="none" poster="hive-boards-reel-poster-jan-2027.jpg" src="https://weber-county-hive.github.io/graphics/reels/utah-15-boards-you-never-voted-on-2027-ig-fb.mp4" style="width:100%;border-radius:10px;display:block;aspect-ratio:9/16;background:#14213D"></video><figcaption>Watch the short version. Music only, about one minute.</figcaption></figure>
+<div class="key"><p><b>What stood out in the records</b></p>
+<p>1. On <b>10 of the 15</b> boards, the Senate president and House speaker each pick or hold at least one seat.</p>
+<p>2. <b>Two</b> of the boards are left out of both the open meetings law and the public records law.</p>
+<p>3. On <b>four</b> boards, lawmakers who sponsored the bill now have seats.</p>
+<p>4. We scanned all 2,130 bills passed from 2023 through 2026 and found at least 39 more new boards, committees and task forces. They are <a href="#more">listed below</a>.</p></div>
+<p><b>To be fair:</b> some seats are held by people voters did elect to another job, such as a lawmaker, the state auditor or a mayor. Voters chose them for that job, not for the board. Many states use appointed boards, and lawmakers voted on each of these bills in public.</p>
 </div></section>
+<section id="boards" class=alt><div class="wrap"><div class="section-head"><span class="eyebrow">2 · The 15 boards</span><h2>What each one does and who fills it</h2></div>
+
+<p>We chose boards created from 2023 through 2026 that deal with public money, water, energy, housing, your data, or checking on government. Tap a button to sort them. A final vote is the last recorded vote in each chamber.</p>
+<div class="filters"><button type="button" data-f="all" aria-pressed="true">All 15</button><button type="button" data-f="energy" aria-pressed="false">Energy and mining</button><button type="button" data-f="water" aria-pressed="false">Water</button><button type="button" data-f="land" aria-pressed="false">Money, land and housing</button><button type="button" data-f="data" aria-pressed="false">Your data</button><button type="button" data-f="courts" aria-pressed="false">Watchdogs</button></div><article class="bill" id="water-ways" data-k="water"><h3>Utah Water Ways</h3><p class="meta"><a href="https://le.utah.gov/~2023/bills/hbillenr/HB0307.pdf" target="_blank" rel="noopener">H.B. 307 (2023)</a> · Primary sponsor: Rep. Calvin R. Musselman · Other chamber: Sen. Scott D. Sandall<br>Final votes: House 71–0, Senate 25–0 (<a href="https://le.utah.gov/~2023/bills/static/HB0307.html" target="_blank" rel="noopener">record</a>) · Seats: 13</p><p><b>Who fills the seats:</b> The governor, House speaker and Senate president jointly pick 9: one rural member, four water district managers and four from business. Four seats belong to state agency heads. (<a href="https://le.utah.gov/xcode/Title79/Chapter2/79-2-S408.html" target="_blank" rel="noopener">79-2-408</a>)</p><p><b>What it can do:</b> Runs public education on saving water as a nonprofit partnership with the state. The 2023 bill gave it $2 million once and $1 million a year.</p><p><b>Can you watch?</b> <b>Disputed.</b> A 2026 <a href="https://le.utah.gov/interim/2026/pdf/00003644.pdf" target="_blank" rel="noopener">legislative budget review (item 11)</a> said it had not posted to the public notice website for over two years and should follow the Open and Public Meetings Act. The review also printed the group's answer: it doesn't believe the law applies, because it was set up as a nonprofit so donors could stay anonymous. It has agreed to post summaries of its minutes on its own site.</p></article><article class="bill" id="fairpark" data-k="land"><h3>Fairpark District board</h3><p class="meta"><a href="https://le.utah.gov/~2024/bills/hbillenr/HB0562.pdf" target="_blank" rel="noopener">H.B. 562 (2024)</a> · Primary sponsor: Rep. Ryan D. Wilcox · Other chamber: Sen. Lincoln Fillmore<br>Final votes: House 51–21, Senate 25–4 (<a href="https://le.utah.gov/~2024/bills/static/HB0562.html" target="_blank" rel="noopener">record</a>) · Seats: 5</p><p><b>Who fills the seats:</b> Governor 2, Senate president 1, House speaker 1, Salt Lake City 1. (<a href="https://le.utah.gov/xcode/Title11/Chapter70/11-70-S302.html" target="_blank" rel="noopener">11-70-302</a>)</p><p><b>What it can do:</b> Oversees land around the state fairpark in Salt Lake City. It can issue bonds, levy some taxes by resolution, and put up to $900 million, or half the cost if that is less, toward a major league stadium.</p><p><b>Can you watch?</b> Meets under the open meetings law and posts minutes.</p><p><b>Also in the record:</b> Its first meeting elected Sen. Scott Sandall chair, 5–0. (<a href="https://www.utah.gov/pmn/files/1154799.pdf" target="_blank" rel="noopener">minutes</a>)</p></article><article class="bill" id="privacy" data-k="data"><h3>Utah Privacy Governing Board</h3><p class="meta"><a href="https://le.utah.gov/~2024/bills/hbillenr/HB0491.pdf" target="_blank" rel="noopener">H.B. 491 (2024)</a> · Primary sponsor: Rep. Jefferson Moss · Other chamber: Sen. Kirk A. Cullimore<br>Final votes: House 71–0, Senate 27–0 (<a href="https://le.utah.gov/~2024/bills/static/HB0491.html" target="_blank" rel="noopener">record</a>) · Seats: 5</p><p><b>Who fills the seats:</b> The governor, Senate president, House speaker, attorney general and state auditor, or a stand-in each one names. (<a href="https://le.utah.gov/xcode/Title63A/Chapter19/63A-19-S201.html" target="_blank" rel="noopener">63A-19-201</a>)</p><p><b>What it can do:</b> Approves the work list of the state Privacy Commission and recommends changes to how government handles your data. In 2026 it took up license plate readers.</p><p><b>Can you watch?</b> Meets under the open meetings law and posts minutes.</p><p><b>Also in the record:</b> Sen. Cullimore, the bill's Senate sponsor, sits on it. (<a href="https://www.utah.gov/pmn/files/1534097.pdf" target="_blank" rel="noopener">Sept. 23, 2026 minutes</a>)</p></article><article class="bill" id="energy-research" data-k="energy"><h3>Utah Energy Research Board</h3><p class="meta"><a href="https://le.utah.gov/~2024/bills/hbillenr/HB0410.pdf" target="_blank" rel="noopener">H.B. 410 (2024)</a> · Primary sponsor: Rep. Christine F. Watkins · Other chamber: Sen. David P. Hinkins<br>Final votes: House 70–0, Senate 28–0 (<a href="https://le.utah.gov/~2024/bills/static/HB0410.html" target="_blank" rel="noopener">record</a>) · Seats: Varies</p><p><b>Who fills the seats:</b> The energy office director chairs it and picks 3. The governor, House speaker and Senate president pick 1 each. Research universities and the higher education commissioner fill the rest. (<a href="https://le.utah.gov/xcode/Title79/Chapter6/79-6-S1003.html" target="_blank" rel="noopener">79-6-1003</a>)</p><p><b>What it can do:</b> Oversees the San Rafael Energy Lab in Emery County, including who does research there. It started as the San Rafael Energy Lab Board.</p><p><b>Can you watch?</b> Posts minutes. (<a href="https://www.utah.gov/pmn/files/1390839.pdf" target="_blank" rel="noopener">Nov. 12, 2025</a>)</p></article><article class="bill" id="water-council" data-k="water"><h3>Water District Water Development Council</h3><p class="meta"><a href="https://le.utah.gov/~2024/bills/sbillenr/SB0211.pdf" target="_blank" rel="noopener">S.B. 211 (2024)</a> · Primary sponsor: Sen. J. Stuart Adams · Other chamber: Rep. Mike Schultz<br>Final votes: House 70–4, Senate 25–1 (<a href="https://le.utah.gov/~2024/bills/static/SB0211.html" target="_blank" rel="noopener">record</a>) · Seats: 5</p><p><b>Who fills the seats:</b> No one outside picks. The managers of the four largest water conservancy districts and the state water resources director hold the seats. (<a href="https://le.utah.gov/xcode/Title11/Chapter13/11-13-S228.html" target="_blank" rel="noopener">11-13-228</a>)</p><p><b>What it can do:</b> Plans for big, long-term water projects, 50 to 75 years out. The law calls it advisory. It can't set state policy, tax or issue bonds.</p><p><b>Can you watch?</b> <b>Left out by law.</b> The <a href="https://le.utah.gov/xcode/Title52/Chapter4/52-4-S103.html" target="_blank" rel="noopener">open meetings law</a> and the <a href="https://le.utah.gov/xcode/Title63G/Chapter2/63G-2-S103.html" target="_blank" rel="noopener">public records law</a> each say this council is an exception to the groups they cover.</p><p><b>Also in the record:</b> The two sponsors were the Senate president and the House speaker.</p></article><article class="bill" id="energy-council" data-k="energy"><h3>Utah Energy Council</h3><p class="meta"><a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0249.pdf" target="_blank" rel="noopener">H.B. 249 (2025)</a> · Primary sponsor: Rep. Carl R. Albrecht · Other chamber: Sen. Ann Millner<br>Final votes: House 56–10, Senate 22–4 (<a href="https://le.utah.gov/~2025/bills/static/HB0249.html" target="_blank" rel="noopener">record</a>) · Seats: 7</p><p><b>Who fills the seats:</b> Governor 2, Senate president 1, House speaker 1, the energy office director, and 2 more picked by those five. It started with 5 seats. (<a href="https://le.utah.gov/xcode/Title79/Chapter6/79-6-S1102.html" target="_blank" rel="noopener">79-6-1102</a>)</p><p><b>What it can do:</b> Works to get power plants and power lines built. A 2026 law, <a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0514.pdf" target="_blank" rel="noopener">H.B. 514</a>, lets it create a new energy district by its own vote. Council members would be that district's board, and it could own power facilities and issue revenue bonds.</p><p><b>Can you watch?</b> The law doesn't take it out of open meetings.</p><p><b>Also in the record:</b> Rep. Albrecht and Sen. Millner, the bill's two sponsors, are both <a href="https://energy.utah.gov/?p=5282" target="_blank" rel="noopener">listed as members</a>.</p></article><article class="bill" id="nuclear" data-k="energy"><h3>Nuclear Energy Consortium</h3><p class="meta"><a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0249.pdf" target="_blank" rel="noopener">H.B. 249 (2025)</a> · Primary sponsor: Rep. Carl R. Albrecht · Other chamber: Sen. Ann Millner<br>Final votes: House 56–10, Senate 22–4 (<a href="https://le.utah.gov/~2025/bills/static/HB0249.html" target="_blank" rel="noopener">record</a>) · Seats: Varies</p><p><b>Who fills the seats:</b> The Senate president and House speaker each name one lawmaker. Four agency leaders have seats. The energy office director picks everyone else. (<a href="https://le.utah.gov/xcode/Title79/Chapter6/79-6-S1201.html" target="_blank" rel="noopener">79-6-1201</a>)</p><p><b>What it can do:</b> Advises the energy office and the Legislature on nuclear power.</p><p><b>Can you watch?</b> The law doesn't take it out of open meetings. We found one agenda and no minutes as of Oct. 29, 2026. (<a href="https://webercountyhive-coder.github.io/Nuclear-Energy/consortium-and-people.html" target="_blank" rel="noopener">our nuclear page</a>)</p><p><b>Also in the record:</b> It is set to end July 1, 2027. <a href="https://le.utah.gov/Session/2027/bills/introduced/SB0011.pdf" target="_blank" rel="noopener">S.B. 11</a> in the 2027 session would remove that end date.</p></article><article class="bill" id="nucleus" data-k="land"><h3>Nucleus Institute board</h3><p class="meta"><a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0530.pdf" target="_blank" rel="noopener">H.B. 530 (2025)</a> · Primary sponsor: Rep. Karen M. Peterson · Other chamber: Sen. Kirk A. Cullimore<br>Final votes: House 71–0, Senate 26–0 (<a href="https://le.utah.gov/~2025/bills/static/HB0530.html" target="_blank" rel="noopener">record</a>) · Seats: 7</p><p><b>Who fills the seats:</b> The higher education commissioner and the institute's own executive director pick 5 members and the chair. The executive director and the Talent Ready Utah director hold the other 2. (<a href="https://le.utah.gov/xcode/Title53H/Chapter16/53H-16-S302.html" target="_blank" rel="noopener">53H-16-302</a>)</p><p><b>What it can do:</b> Runs the Nucleus Fund, which invests in new companies tied to Utah colleges. It grew out of the 2023 Utah Innovation Lab.</p><p><b>Can you watch?</b> <b>Left out by law.</b> The institute and its fund are <a href="https://le.utah.gov/xcode/Title53H/Chapter16/53H-16-S202.html" target="_blank" rel="noopener">not subject to</a> the open meetings law or the public records law.</p><p><b>Also in the record:</b> <a href="https://le.utah.gov/Session/2027/bills/introduced/SB0038.pdf" target="_blank" rel="noopener">S.B. 38</a> in the 2027 session would call it an agency within higher education. As introduced, it keeps both exemptions.</p></article><article class="bill" id="prosecutor" data-k="courts"><h3>Prosecutor Conduct Commission</h3><p class="meta"><a href="https://le.utah.gov/Session/2025/bills/enrolled/SB0318.pdf" target="_blank" rel="noopener">S.B. 318 (2025)</a> · Primary sponsor: Sen. Todd Weiler · Other chamber: Rep. Karianne Lisonbee<br>Final votes: House 69–0, Senate 21–0 (<a href="https://le.utah.gov/~2025/bills/static/SB0318.html" target="_blank" rel="noopener">record</a>) · Seats: 6</p><p><b>Who fills the seats:</b> Attorney general 1, the prosecutors' association 2, the state crime commission director 1, governor 2 retired judges. The Senate must approve all six. (<a href="https://le.utah.gov/xcode/Title63M/Chapter7/63M-7-S1102.html" target="_blank" rel="noopener">63M-7-1102</a>)</p><p><b>What it can do:</b> Looks into complaints about prosecutors. It can issue subpoenas. It can't discipline anyone.</p><p><b>Can you watch?</b> Its findings are public only in limited cases.</p></article><article class="bill" id="spaceport" data-k="land"><h3>Spaceport Exploration Committee</h3><p class="meta"><a href="https://le.utah.gov/Session/2025/bills/enrolled/SB0062.pdf" target="_blank" rel="noopener">S.B. 62 (2025)</a> · Primary sponsor: Sen. Jerry W. Stevenson · Other chamber: Rep. Val L. Peterson<br>Final votes: House 63–8, Senate 25–1 (<a href="https://le.utah.gov/~2025/bills/static/SB0062.html" target="_blank" rel="noopener">record</a>) · Seats: 15</p><p><b>Who fills the seats:</b> Senate president 2, House speaker 2, governor 4, two military liaisons picked by the co-chairs, and five set by job, including the head of the state's largest aerospace industry group. (<a href="https://le.utah.gov/xcode/Title72/Chapter10/72-10-S1302.html" target="_blank" rel="noopener">72-10-1302</a>)</p><p><b>What it can do:</b> Studied a Utah spaceport with $1 million. Its <a href="https://le.utah.gov/interim/2026/pdf/00004012.pdf" target="_blank" rel="noopener">Oct. 30, 2026 report</a> recommends sites near Delta and Green River, $2.5 million for federal licensing work, two new state jobs at about $500,000 a year, and three more years for the committee.</p><p><b>Can you watch?</b> Posts agendas and meeting materials.</p><p><b>Also in the record:</b> Both sponsors, Sen. Stevenson and Rep. Peterson, are on it. Sen. Millner co-chairs it. (<a href="https://le.utah.gov/interim/2026/pdf/00004012.pdf" target="_blank" rel="noopener">member list</a>)</p></article><article class="bill" id="minerals" data-k="energy"><h3>Critical Minerals Council</h3><p class="meta"><a href="https://le.utah.gov/Session/2026/bills/enrolled/SB0254.pdf" target="_blank" rel="noopener">S.B. 254 (2026)</a> · Primary sponsor: Sen. Ann Millner · Other chamber: Rep. David Shallenberger<br>Final votes: House 70–2, Senate 20–1 (<a href="https://le.utah.gov/~2026/bills/static/SB0254.html" target="_blank" rel="noopener">record</a>) · Seats: 11</p><p><b>Who fills the seats:</b> Governor 4, House speaker 1, Senate president 1, three by job, and 2 more picked by the others. (<a href="https://le.utah.gov/xcode/Title79/Chapter10/79-10-S301.html" target="_blank" rel="noopener">79-10-301</a>)</p><p><b>What it can do:</b> Sets the state plan for mining minerals such as lithium and helps set up critical minerals zones. A member with a financial interest must disclose it in writing but may still take part. No member may vote on a single permit.</p><p><b>Can you watch?</b> Members were trained on open meetings. The Aug. 25, 2026 agenda listed a <a href="https://www.utah.gov/pmn/files/1478609.pdf" target="_blank" rel="noopener">closed session about adding members</a>.</p><p><b>Also in the record:</b> Both sponsors, Sen. Millner and Rep. Shallenberger, are <a href="https://www.utah.gov/pmn/files/1451143.pdf" target="_blank" rel="noopener">on it</a>.</p></article><article class="bill" id="econ" data-k="land"><h3>Economic Development Council</h3><p class="meta"><a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0475.pdf" target="_blank" rel="noopener">H.B. 475 (2026)</a> · Primary sponsor: Rep. Calvin Roberts · Other chamber: Sen. Kirk A. Cullimore<br>Final votes: House 58–2, Senate 27–2 (<a href="https://le.utah.gov/~2026/bills/static/HB0475.html" target="_blank" rel="noopener">record</a>) · Seats: 10</p><p><b>Who fills the seats:</b> The governor chairs it. The Senate president and House speaker have seats. The Inland Port, Point of the Mountain, Fairpark District and MIDA boards each send one. So do the trust lands agency, the cities' league and the counties' association. (<a href="https://le.utah.gov/xcode/Title63N/Chapter1a/63N-1a-S501.html" target="_blank" rel="noopener">63N-1a-501</a>)</p><p><b>What it can do:</b> Sets the state's goals for business growth and which industries to go after.</p><p><b>Can you watch?</b> The law doesn't take it out of open meetings.</p><p><b>Also in the record:</b> Four of its ten seats are filled by other appointed boards.</p></article><article class="bill" id="gsl-board" data-k="water"><h3>Great Salt Lake Preservation Board</h3><p class="meta"><a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0410.pdf" target="_blank" rel="noopener">H.B. 410 (2026)</a> · Primary sponsor: Rep. Jill Koford · Other chamber: Sen. Scott D. Sandall<br>Final votes: House 71–1, Senate 25–0 (<a href="https://le.utah.gov/~2026/bills/static/HB0410.html" target="_blank" rel="noopener">record</a>) · Seats: 5</p><p><b>Who fills the seats:</b> Governor 1 farm member. The other four seats go to state officials. Two of those don't vote. (<a href="https://le.utah.gov/xcode/Title73/Chapter34/73-34-S201.html" target="_blank" rel="noopener">73-34-201</a>)</p><p><b>What it can do:</b> Sets prices and picks farms to lease water from, to help the Great Salt Lake. The bill put $2.75 million into the program for 2027.</p><p><b>Can you watch?</b> The law doesn't take it out of open meetings.</p></article><article class="bill" id="housing" data-k="land"><h3>State Housing Infrastructure Partnership Board</h3><p class="meta"><a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0492.pdf" target="_blank" rel="noopener">H.B. 492 (2026)</a> · Primary sponsor: Rep. Calvin Roberts · Other chamber: Sen. Kirk A. Cullimore<br>Final votes: House 66–5, Senate 27–0 (<a href="https://le.utah.gov/~2026/bills/static/HB0492.html" target="_blank" rel="noopener">record</a>) · Seats: 5</p><p><b>Who fills the seats:</b> Governor 1, Senate president 1, House speaker 1, and the heads of the economic development office and the transportation department. (<a href="https://le.utah.gov/xcode/Title63N/Chapter3/63N-3-S1803.html" target="_blank" rel="noopener">63N-3-1803</a>)</p><p><b>What it can do:</b> Decides which cities and districts get loans for pipes and roads that serve new housing. The bill moved $100 million into the fund.</p><p><b>Can you watch?</b> The law doesn't take it out of open meetings.</p></article><article class="bill" id="medicaid" data-k="courts"><h3>Medicaid Inspector General Advisory Board</h3><p class="meta"><a href="https://le.utah.gov/Session/2026/bills/enrolled/SB0147.pdf" target="_blank" rel="noopener">S.B. 147 (2026)</a> · Primary sponsor: Sen. Luz Escamilla · Other chamber: Rep. Norman K Thurston<br>Final votes: House 68–0, Senate 28–0 (<a href="https://le.utah.gov/~2026/bills/static/SB0147.html" target="_blank" rel="noopener">record</a>) · Seats: Set by rule</p><p><b>Who fills the seats:</b> The Department of Government Operations writes the rules for who sits on it. The health department director and the state Medicaid director must be included. (<a href="https://le.utah.gov/xcode/Title63A/Chapter13/63A-13-S701.html" target="_blank" rel="noopener">63A-13-701</a>)</p><p><b>What it can do:</b> Advises the office that looks for waste and fraud in Medicaid, and reviews its audit plan.</p><p><b>Can you watch?</b> <b>Covered.</b> The bill says the open meetings law applies.</p></article>
+<div id="more"><details class="q"><summary>At least 39 more new boards, committees and task forces (tap to open)</summary><p>These came from the same scan. Some are short-term study groups, some are made up of lawmakers, and a few have since ended. We may have missed some. We left out boards that were only renamed or merged when we could tell.</p><h4 style="font:700 20px Arial,sans-serif;margin:18px 0 6px">2023</h4><ul><li>Domestic Violence Data Task Force (<a href="https://le.utah.gov/~2023/bills/hbillenr/HB0043.pdf" target="_blank" rel="noopener">H.B. 43</a>)</li><li>School Security Task Force (<a href="https://le.utah.gov/~2023/bills/hbillenr/HB0061.pdf" target="_blank" rel="noopener">H.B. 61</a>)</li><li>Medical Cannabis Policy Advisory Board (<a href="https://le.utah.gov/~2023/bills/hbillenr/HB0072.pdf" target="_blank" rel="noopener">H.B. 72</a>)</li><li>Justice Court Reform Task Force (<a href="https://le.utah.gov/~2023/bills/hbillenr/HB0210.pdf" target="_blank" rel="noopener">H.B. 210</a>)</li><li>Business and Chancery Court Nominating Commission (<a href="https://le.utah.gov/~2023/bills/hbillenr/HB0216.pdf" target="_blank" rel="noopener">H.B. 216</a>)</li><li>Utah Victim Services Commission (<a href="https://le.utah.gov/~2023/bills/hbillenr/HB0244.pdf" target="_blank" rel="noopener">H.B. 244</a>)</li><li>Sex Offense Management Board (<a href="https://le.utah.gov/~2023/bills/hbillenr/HB0268.pdf" target="_blank" rel="noopener">H.B. 268</a>)</li><li>County Recorder Standards Board (<a href="https://le.utah.gov/~2023/bills/hbillenr/HB0351.pdf" target="_blank" rel="noopener">H.B. 351</a>)</li><li>Correctional Postnatal and Early Childhood Advisory Board (<a href="https://le.utah.gov/~2023/bills/hbillenr/HB0429.pdf" target="_blank" rel="noopener">H.B. 429</a>)</li><li>Olympic and Paralympic Winter Games Coordination Committee (<a href="https://le.utah.gov/~2023/bills/hbillenr/HB0430.pdf" target="_blank" rel="noopener">H.B. 430</a>): made up of lawmakers</li><li>State Employee Benefits Advisory Commission (<a href="https://le.utah.gov/~2023/bills/sbillenr/SB0022.pdf" target="_blank" rel="noopener">S.B. 22</a>)</li><li>Hydrogen advisory council (<a href="https://le.utah.gov/~2023/bills/sbillenr/SB0062.pdf" target="_blank" rel="noopener">S.B. 62</a>)</li><li>Electrification of Transportation Infrastructure Steering Committee (<a href="https://le.utah.gov/~2023/bills/sbillenr/SB0125.pdf" target="_blank" rel="noopener">S.B. 125</a>)</li><li>State Fair Park Authority (<a href="https://le.utah.gov/~2023/bills/sbillenr/SB0187.pdf" target="_blank" rel="noopener">S.B. 187</a>): took over from the Utah State Fair Corporation</li></ul><h4 style="font:700 20px Arial,sans-serif;margin:18px 0 6px">2024</h4><ul><li>Education Advisory Board (<a href="https://le.utah.gov/~2024/bills/hbillenr/HB0084.pdf" target="_blank" rel="noopener">H.B. 84</a>): advises the School Security Task Force</li><li>Shelter Cities Advisory Board (<a href="https://le.utah.gov/~2024/bills/hbillenr/HB0298.pdf" target="_blank" rel="noopener">H.B. 298</a>)</li><li>Victim rights committee (<a href="https://le.utah.gov/~2024/bills/hbillenr/HB0308.pdf" target="_blank" rel="noopener">H.B. 308</a>): one in each judicial district</li><li>Utah Behavioral Health Commission (<a href="https://le.utah.gov/~2024/bills/sbillenr/SB0027.pdf" target="_blank" rel="noopener">S.B. 27</a>)</li><li>Decommissioned Asset Disposition Authority (<a href="https://le.utah.gov/~2024/bills/sbillenr/SB0161.pdf" target="_blank" rel="noopener">S.B. 161</a>): repealed a year later by <a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0070.pdf" target="_blank" rel="noopener">H.B. 70 (2025)</a>, the same bill that also set up the Energy Council</li><li>Revitalization Zone Committee (<a href="https://le.utah.gov/~2024/bills/sbillenr/SB0272.pdf" target="_blank" rel="noopener">S.B. 272</a>): reviewed the downtown Salt Lake City arena plan</li></ul><h4 style="font:700 20px Arial,sans-serif;margin:18px 0 6px">2025</h4><ul><li>First Credential Oversight Committee (<a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0260.pdf" target="_blank" rel="noopener">H.B. 260</a>)</li><li>Shelter Counties Advisory Board (<a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0329.pdf" target="_blank" rel="noopener">H.B. 329</a>)</li><li>Outdoor Recreation Mitigation Board (<a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0456.pdf" target="_blank" rel="noopener">H.B. 456</a>)</li><li>Affordable housing infrastructure grant board (<a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0502.pdf" target="_blank" rel="noopener">H.B. 502</a>)</li><li>Data Systems and Reporting Advisory Committee (<a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0508.pdf" target="_blank" rel="noopener">H.B. 508</a>)</li><li>Utah-Ireland Trade Commission (<a href="https://le.utah.gov/Session/2025/bills/enrolled/SB0106.pdf" target="_blank" rel="noopener">S.B. 106</a>)</li><li>Congregate Care Advisory Committee (<a href="https://le.utah.gov/Session/2025/bills/enrolled/SB0297.pdf" target="_blank" rel="noopener">S.B. 297</a>)</li><li>Asset and Investment Review Task Force (<a href="https://le.utah.gov/Session/2025/bills/enrolled/SB0323.pdf" target="_blank" rel="noopener">S.B. 323</a>)</li><li>Major sporting event venue zone committee (<a href="https://le.utah.gov/Session/2025/bills/enrolled/SB0333.pdf" target="_blank" rel="noopener">S.B. 333</a>)</li></ul><h4 style="font:700 20px Arial,sans-serif;margin:18px 0 6px">2026</h4><ul><li>Independent ethics commission (<a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0194.pdf" target="_blank" rel="noopener">H.B. 194</a>): for complaints about State Board of Education members</li><li>Advisory tech council (<a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0218.pdf" target="_blank" rel="noopener">H.B. 218</a>): for the State Board of Education; the law says it may be set up</li><li>Constitutional Court Nominating Commission (<a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0366.pdf" target="_blank" rel="noopener">H.B. 366</a>): only takes effect if a court strikes down or blocks a 2026 law on three-judge panels</li><li>Firefighter Cancer Benefit Trust Fund Board of Trustees (<a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0416.pdf" target="_blank" rel="noopener">H.B. 416</a>)</li><li>Design Review Board (<a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0481.pdf" target="_blank" rel="noopener">H.B. 481</a>)</li><li>Highway designation review committee (<a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0491.pdf" target="_blank" rel="noopener">H.B. 491</a>): made up of lawmakers</li><li>Increment authorization committee (<a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0507.pdf" target="_blank" rel="noopener">H.B. 507</a>): one is formed for each proposed development zone that would use property tax growth; the Senate president and House speaker each name two members</li><li>School and Institutional Trust Beneficiaries' Advocacy Council (<a href="https://le.utah.gov/Session/2026/bills/enrolled/SB0043.pdf" target="_blank" rel="noopener">S.B. 43</a>)</li><li>Statewide Youth Apprenticeship Governance Council (<a href="https://le.utah.gov/Session/2026/bills/enrolled/SB0195.pdf" target="_blank" rel="noopener">S.B. 195</a>)</li><li>Constables Licensing Board (<a href="https://le.utah.gov/Session/2026/bills/enrolled/SB0218.pdf" target="_blank" rel="noopener">S.B. 218</a>)</li></ul></details></div>
+</div></section>
+<section id="picks"><div class="wrap"><div class="section-head"><span class="eyebrow">3 · Who picks</span><h2>The same few offices fill most of these boards</h2></div>
+
+<figure><div><div class="hb" style="grid-template-columns:170px 1fr 90px"><span>Governor</span><i style="width:73%"></i><span>11 of 15</span></div><div class="hb w" style="grid-template-columns:170px 1fr 90px"><span>Senate president</span><i style="width:67%"></i><span>10 of 15</span></div><div class="hb w" style="grid-template-columns:170px 1fr 90px"><span>House speaker</span><i style="width:67%"></i><span>10 of 15</span></div><div class="hb" style="grid-template-columns:170px 1fr 90px"><span>Agency heads by job</span><i style="width:87%"></i><span>13 of 15</span></div><div class="hb" style="grid-template-columns:170px 1fr 90px"><span>Industry or outside group</span><i style="width:60%"></i><span>9 of 15</span></div><div class="hb" style="grid-template-columns:170px 1fr 90px"><span>Voters</span><i style="width:0"></i><span>0 of 15</span></div></div><figcaption>How many of the 15 boards each one picks a member for, or sits on. Medicaid's board is counted under agencies, because an agency writes the rules for its seats. Next: board by board.</figcaption></figure>
+<style>@media(max-width:600px){table.dots{font-size:14px!important;table-layout:fixed}table.dots td{font-size:14.5px!important;padding:8px 2px!important;overflow-wrap:anywhere}table.dots th{font-size:11px!important;padding:8px 2px!important}table.dots th:first-child{width:36%}table.dots span{width:18px!important;height:18px!important}}</style><div class="scroll"><table class="t dots"><tr><th>Board</th><th>Gov.</th><th>Senate pres.</th><th>House spkr.</th><th>Agency heads</th><th>Outside group</th></tr><tr><td><a href="#water-ways">Utah Water Ways</a></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td></tr><tr><td><a href="#fairpark">Fairpark District board</a></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td></tr><tr><td><a href="#privacy">Utah Privacy Governing Board</a></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td></tr><tr><td><a href="#energy-research">Utah Energy Research Board</a></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td></tr><tr><td><a href="#water-council">Water District Water Development Council</a></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td></tr><tr><td><a href="#energy-council">Utah Energy Council</a></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td></tr><tr><td><a href="#nuclear">Nuclear Energy Consortium</a></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td></tr><tr><td><a href="#nucleus">Nucleus Institute board</a></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td></tr><tr><td><a href="#prosecutor">Prosecutor Conduct Commission</a></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td></tr><tr><td><a href="#spaceport">Spaceport Exploration Committee</a></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td></tr><tr><td><a href="#minerals">Critical Minerals Council</a></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td></tr><tr><td><a href="#econ">Economic Development Council</a></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td></tr><tr><td><a href="#gsl-board">Great Salt Lake Preservation Board</a></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td></tr><tr><td><a href="#housing">State Housing Infrastructure Partnership Board</a></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td></tr><tr><td><a href="#medicaid">Medicaid Inspector General Advisory Board</a></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td><td style="text-align:center"><span aria-label="yes" style="display:inline-block;width:24px;height:24px;border-radius:50%;background:#A9822F"></span></td><td style="text-align:center"><span aria-label="no" style="color:#6B7385">–</span></td></tr></table></div>
+<p class="fine">A gold dot means that person or group picks a member, holds a seat, or has a seat set aside in the law. Read from the current code sections linked on each card.</p>
+<figure><img src="hive-boards-who-picks-dec-2026.png" alt="Graphic: who fills the seats on 15 Utah boards created since 2023. Governor 11, Senate president 10, House speaker 10, voters 0."><figcaption>Share this one. Source: Utah Code and enrolled bills.</figcaption></figure>
+<h3>Close to home</h3><p>Three of the 14 bills behind these boards had a primary sponsor who represents part of Weber County: <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#ryan-wilcox" target="_blank" rel="noopener">Rep. Ryan Wilcox</a> (Fairpark District), <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#jill-koford" target="_blank" rel="noopener">Rep. Jill Koford</a> (Great Salt Lake Preservation Board) and <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#ann-millner" target="_blank" rel="noopener">Sen. Ann Millner</a> (Critical Minerals Council). Millner was also the Senate sponsor of the bill behind the Energy Council and the Nuclear Energy Consortium.</p>
+</div></section>
+<section id="watch" class=alt><div class="wrap"><div class="section-head"><span class="eyebrow">4 · Open or closed</span><h2>Can you watch these boards?</h2></div>
+
+<p>Utah's <a href="https://le.utah.gov/xcode/Title52/Chapter4/52-4-S103.html" target="_blank" rel="noopener">Open and Public Meetings Act</a> covers most state boards. It means posted agendas, open doors and minutes. Here is where the 15 differ.</p>
+<div class="scroll"><table class="t"><tr><th>What the record shows</th><th>Boards</th></tr>
+<tr><td><b>Left out by name</b> of both the open meetings and public records laws</td><td><a href="#water-council">Water District Water Development Council</a>, <a href="#nucleus">Nucleus Institute</a></td></tr>
+<tr><td><b>Disputed.</b> A legislative budget review says the law applies; the group says it doesn't</td><td><a href="#water-ways">Utah Water Ways</a></td></tr>
+<tr><td><b>Covered, says its own bill</b></td><td><a href="#medicaid">Medicaid Inspector General Advisory Board</a></td></tr>
+<tr><td><b>No exemption found</b> in the bill that created it</td><td>The other 11. We have seen posted minutes or agendas for the Fairpark District, Privacy, Energy Research, Critical Minerals and Spaceport boards. We haven't checked the posting record of the rest.</td></tr></table></div>
+<h3>What was said, and what the record shows</h3>
+<div class="scroll"><table class="t"><tr><th>What was said</th><th>What the record shows</th></tr>
+<tr><td>Utah Water Ways doesn't believe the open meetings law applies to it. State attorneys and its own agreed that donors' concerns about being named were valid, so it was set up as a nonprofit. (<a href="https://le.utah.gov/interim/2026/pdf/00003644.pdf" target="_blank" rel="noopener">budget review, item 11, agency response</a>)</td><td>The same review says it "has failed to post to the website for over two years" while receiving public money. It asked lawmakers to consider making the law clearer.</td></tr>
+<tr><td>S.B. 211 calls the water council "advisory." (<a href="https://le.utah.gov/~2024/bills/sbillenr/SB0211.pdf" target="_blank" rel="noopener">line 134</a>)</td><td>That is what the law says. The same bill also added the exceptions to the open meetings and public records laws, so there is no required public record of its advice.</td></tr></table></div>
+</div></section>
+<section id="sponsors"><div class="wrap"><div class="section-head"><span class="eyebrow">5 · Sponsors with seats</span><h2>Lawmakers who sponsored a board and now sit on it</h2></div>
+
+<p>In each case below, state law lets the Senate president or House speaker choose who takes the seat. We found nothing in these laws that keeps a sponsor from being chosen.</p>
+<div class="scroll"><table class="t"><tr><th>Board</th><th>Sponsors who now have seats</th><th>Record</th></tr>
+<tr><td>Utah Energy Council</td><td><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#carl-albrecht" target="_blank" rel="noopener">Rep. Carl Albrecht</a> (primary) and <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#ann-millner" target="_blank" rel="noopener">Sen. Ann Millner</a> (Senate)</td><td><a href="https://energy.utah.gov/?p=5282" target="_blank" rel="noopener">Energy office member list</a></td></tr>
+<tr><td>Spaceport Exploration Committee</td><td><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#jerry-stevenson" target="_blank" rel="noopener">Sen. Jerry Stevenson</a> (primary) and <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#val-peterson" target="_blank" rel="noopener">Rep. Val Peterson</a> (House)</td><td><a href="https://le.utah.gov/interim/2026/pdf/00004012.pdf" target="_blank" rel="noopener">Final report, member list</a></td></tr>
+<tr><td>Critical Minerals Council</td><td><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#ann-millner" target="_blank" rel="noopener">Sen. Ann Millner</a> (primary) and <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#david-shallenberger" target="_blank" rel="noopener">Rep. David Shallenberger</a> (House)</td><td><a href="https://www.utah.gov/pmn/files/1451143.pdf" target="_blank" rel="noopener">June 19, 2026 agenda</a></td></tr>
+<tr><td>Utah Privacy Governing Board</td><td><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#kirk-cullimore" target="_blank" rel="noopener">Sen. Kirk Cullimore</a> (Senate). He lost his seat in November, and his term ends in January.</td><td><a href="https://www.utah.gov/pmn/files/1534097.pdf" target="_blank" rel="noopener">Sept. 23, 2026 minutes</a></td></tr></table></div>
+<p><b>What the seats pay:</b> the bills we read say most members get no salary, only per diem and travel. Lawmakers on some of the boards are paid their legislative daily rate for meetings.</p>
+</div></section>
+<section id="when" class=alt><div class="wrap"><div class="section-head"><span class="eyebrow">6 · When</span><h2>Four years of new boards</h2></div>
+<ul class="tl"><li><b>2023</b>Utah Water Ways. The Utah Innovation Lab, which later became Nucleus.</li><li><b>2024</b>Fairpark District, Privacy Governing Board, San Rafael Energy Lab Board (now Energy Research Board) and the water district council. The Decommissioned Asset Disposition Authority was also created; it was repealed the next year.</li><li><b>2025</b>Energy Council, Nuclear Energy Consortium, Nucleus Institute, Prosecutor Conduct Commission and Spaceport Exploration Committee.</li><li><b>2026</b>Critical Minerals Council, Economic Development Council, Great Salt Lake Preservation Board, State Housing Infrastructure Partnership Board and Medicaid Inspector General Advisory Board. H.B. 514 gave the Energy Council the power to create an energy district.</li><li><b>Jan. 19, 2027</b>The 2027 session starts. <a href="https://le.utah.gov/Session/2027/bills/introduced/SB0011.pdf" target="_blank" rel="noopener">S.B. 11</a> would keep the Nuclear Energy Consortium past its end date. <a href="https://le.utah.gov/Session/2027/bills/introduced/SB0038.pdf" target="_blank" rel="noopener">S.B. 38</a> would change how the state tracks independent groups like Nucleus. Both are proposals.</li><li><b>July 1, 2027</b>The Spaceport committee and the Nuclear Energy Consortium end, unless lawmakers extend them.</li></ul><figure><img src="hive-boards-15-never-voted-dec-2026.png" alt="Graphic: 15 boards you never voted on, created by Utah lawmakers since 2023, listed by topic."><figcaption>All 15 on one card. Source: enrolled bills, le.utah.gov.</figcaption></figure>
+</div></section>
+<section id="scores"><div class="wrap"><div class="section-head"><span class="eyebrow">7 · Scores</span><h2>How we grade these boards</h2></div>
+
+<h3>First look: the 15 boards as a group</h3>
+<p>These grades look at the laws as written. They don't grade any person. A C means the legal minimum.</p>
+<div class="scroll"><table class="t"><tr><th>Measure</th><th>Grade</th><th>Why (record)</th></tr>
+<tr><td><b>Transparency</b></td><td class="grade">C−</td><td>Eleven have no exemption we found, and one is covered by name. Two are left out of both laws, and one disputes that the law applies.</td></tr>
+<tr><td><b>Financial accountability</b></td><td class="grade">C</td><td>Most of the money goes through the state budget. The Nucleus Fund files a yearly report and an audit but is outside the records law.</td></tr>
+<tr><td><b>Environmental impact</b></td><td class="grade">Incomplete</td><td>Several boards deal with water, mining and energy. We haven't measured results yet.</td></tr>
+<tr><td><b>Power</b></td><td class="grade">D</td><td>The Senate president and House speaker each fill or hold seats on 10 of 15. The public has no direct say on any.</td></tr>
+<tr><td><b>Community impact</b></td><td class="grade">Incomplete</td><td>Most of these boards are under two years old. Who pays and who benefits isn't clear yet.</td></tr></table></div>
+<h3>Boards we have scored one by one</h3>
+<p>Our board rubric has seven parts, scored from −3 to +3 each. We have run it in full on one board so far.</p>
+<details class="q" open><summary>Prosecutor Conduct Commission: −16 out of a possible +21</summary><div class="scroll"><table class="t"><tr><th>Part</th><th>Score</th><th>Why</th></tr><tr><td>Transparency</td><td class="grade">−3</td><td>Complaint records and investigations are closed under a public-records exemption written into the bill itself.</td></tr><tr><td>Enforcement power</td><td class="grade">−3</td><td>No authority to discipline; findings are referred to the State Bar's own closed process.</td></tr><tr><td>Conflicts of interest</td><td class="grade">−3</td><td>The commission includes current and former prosecutors; the executive director spent two decades as a prosecutor before taking the role.</td></tr><tr><td>Appointment accountability</td><td class="grade">−1</td><td>Senate confirmation required, but no record of contested hearings.</td></tr><tr><td>Public participation</td><td class="grade">−3</td><td>Complaints must show a "clear and unambiguous" violation to be investigated at all.</td></tr><tr><td>Structural independence</td><td class="grade">−1</td><td>Housed inside the Commission on Criminal and Juvenile Justice, itself a criminal-justice coordinating body.</td></tr><tr><td>Mandate specificity</td><td class="grade">−2</td><td>No statutory examples of misconduct; investigation is discretionary.</td></tr></table></div></details>
+<details class="q"><summary>Utah Privacy Governing Board: documented, not yet scored</summary><p>Five members oversee the Office of Data Privacy and approve the work list of the Privacy Commission below it. Sen. Kirk Cullimore, the Senate sponsor of the 2024 law, sits on the board that oversees how it is carried out. We have not run the full seven-part score.</p></details>
+<details class="q"><summary>Older boards we also track</summary><ul><li><b>Land Conservation Board.</b> Created in 2022 (Laws of Utah 2022, Chapter 68). New members were appointed in May 2026. Partly mapped.</li><li><b>Federalism Commission.</b> Changed by H.B. 170 (2022) and later bills. Partly mapped. <a href="weber-hive-committee-federalism.html">Our page</a></li><li><b>Cybersecurity Commission.</b> Created by <a href="https://le.utah.gov/~2022/bills/hbillenr/HB0280.pdf" target="_blank" rel="noopener">H.B. 280 (2022)</a>. <a href="https://le.utah.gov/Session/2026/bills/enrolled/SB0123.pdf" target="_blank" rel="noopener">S.B. 123 (2026)</a> changed its members. Not scored.</li><li><b>Great Salt Lake Commissioner.</b> <a href="https://le.utah.gov/~2023/bills/hbillenr/HB0491.pdf" target="_blank" rel="noopener">H.B. 491 (2023)</a> created the office. It is one person named by the governor with Senate approval, not a board. The Great Salt Lake Advisory Council that works with it already existed.</li><li><b>Great Salt Lake Trust Council.</b> A group of 10 inside a private water trust. <a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0520.pdf" target="_blank" rel="noopener">H.B. 520 (2025)</a> gave it review of some of the commissioner's water spending.</li></ul></details>
+</div></section>
+<section id="air" class=alt><div class="wrap"><div class="section-head"><span class="eyebrow">8 · One thread</span><h2>What happened to one public board: air quality, 2017 to 2029</h2></div>
+
+<p>This shows why it matters who sits on a board, and what can happen to one later. We corrected several items here in December. See <a href="#fixes">what we corrected</a>.</p>
+<ul class="tl"><li><b>2017 · H.B. 392</b><span class="fine">Rep. Timothy Hawkes, Sen. Todd Weiler · signed March 20, 2017</span><br>Created the Air Quality Policy Advisory Board. Its ten voting seats were split among legislators, a state air quality official, industry, an academic and a nonprofit. Its job was to recommend laws based on "best available science." Final votes: House 72–0, Senate 21–5. (<a href="https://le.utah.gov/~2017/bills/static/HB0392.html" target="_blank" rel="noopener">record</a>)<br><b>In short:</b> Added a public, mixed review board.</li><li><b>2024 · H.B. 373</b><span class="fine">Rep. Casey Snider, Sen. Scott Sandall · signed March 13, 2024</span><br>Repealed that board. It had the environmental department meet with the <a href="https://le.utah.gov/xcode/Title19/Chapter1/19-1-S110.html" target="_blank" rel="noopener">Federalism Commission</a> instead, where they may discuss what regulated industries need. It also moved one job, certifying pollution-control equipment for a sales tax break at oil, gas and mining sites, to the Division of Oil, Gas and Mining. Final votes: House 57–10, Senate 20–6. (<a href="https://le.utah.gov/~2024/bills/hbillenr/HB0373.pdf" target="_blank" rel="noopener">bill</a>)<br><b>In short:</b> Ended the mixed board.</li><li><b>2024 · Chapter 25</b><span class="fine">Amends 51-9-306, severance tax revenue</span><br>Sends part of the state's oil, gas and mining tax money to restricted accounts for the state agencies that oversee those industries. (<a href="https://le.utah.gov/xcode/Title51/Chapter9/51-9-S306.html" target="_blank" rel="noopener">law</a>)<br><b>In short:</b> Steady money, tied to the industries being overseen.</li><li><b>2025 · H.B. 420 (Chapter 264)</b><span class="fine">Rep. Andrew Stoddard, Sen. Kirk Cullimore · signed March 25, 2025</span><br>Rewrote a 2023 law on halogen pollution. The old law said the state "shall" finish a plan to cut it in six counties, including Weber, by the end of 2024. The new one says the state "may" make a plan and "may" require it, only for magnesium operations that could put out 3,000 tons or more a year. It keeps a yearly report. (<a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0420.pdf" target="_blank" rel="noopener">lines 38–57 and 58–74</a>)<br><b>In short:</b> A requirement became a choice.</li><li><b>2026 · S.B. 12</b><span class="fine">Sen. Todd Weiler · signed March 23, 2026</span><br>Changed the end dates of a long list of programs. The same section still lists four environmental laws, on air, drinking water, water quality and waste, to end July 1, 2029. The bill left those four dates as they were. (<a href="https://le.utah.gov/Session/2026/bills/enrolled/SB0012.pdf" target="_blank" rel="noopener">lines 137–147</a>)<br><b>In short:</b> No change to the 2029 dates.</li></ul>
+<figure><img src="hive-air-quality-board-2017-2024-dec-2026.png" loading="lazy" alt="Graphic: the air policy advisory board had 10 voting seats. Created 2017, House 72 to 0, Senate 21 to 5. Repealed 2024, House 57 to 10, Senate 20 to 6."><figcaption>The board that ended, seat by seat. The separate Air Quality Board, which makes the rules, was not repealed. <a href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb373.html">Read the full bill page</a>.</figcaption></figure>
+</div></section>
+<section id="views"><div class="wrap"><div class="section-head"><span class="eyebrow">9 · Fair look</span><h2>Appointed boards: three perspectives</h2></div>
+
+<div class="scroll"><table class="t"><tr><th>Perspective</th><th>Tied to the record</th></tr>
+<tr><td><b>Could help the public</b></td><td>Boards can bring in people who know the subject. The Great Salt Lake board gives $2.75 million in farm water leasing a process with yearly applications. The Prosecutor Conduct Commission gives people a place to send a complaint that didn't exist before.</td></tr>
+<tr><td><b>Could cost the public</b></td><td>Two boards are outside the open meetings and records laws. The Energy Council can create a district that owns power facilities and issues bonds without the petition steps other districts need (H.B. 514, lines 128–131).</td></tr>
+<tr><td><b>Neutral or not yet known</b></td><td>Most are new. Lawmakers can change or end any of them, and they did end one within a year. All 14 bills got recorded votes, and 6 of the 14 passed with no "no" votes in either chamber's final vote.</td></tr></table></div>
+<details class="q"><summary>Four viewpoints</summary><ul><li><b>The public:</b> who do I call if I disagree with a board, and can I speak at its meeting?</li><li><b>Government:</b> a board can move faster and hold expertise the Legislature doesn&rsquo;t have between sessions.</li><li><b>Business:</b> industry seats mean the people doing the work are heard. They can also mean a company&rsquo;s own industry helps set the plan.</li><li><b>An auditor:</b> are conflicts written down, are minutes posted, and does anyone check?</li></ul></details>
+</div></section>
+<section id="ask" class=alt><div class="wrap"><div class="section-head"><span class="eyebrow">10 · Your turn</span><h2>Questions you can ask, and who to ask</h2></div>
+
+<ol class="qs">
+<li><b>Will the Water District Water Development Council post its agendas and minutes, even though the law doesn't make it?</b><br>Ask the <a href="https://water.utah.gov/" target="_blank" rel="noopener">Utah Division of Water Resources</a>, whose director has a seat.</li>
+<li><b>Is Weber Basin one of the four districts on that council, and what has the council recommended?</b><br>Ask the <a href="https://weberbasin.gov/" target="_blank" rel="noopener">Weber Basin Water Conservancy District</a>.</li>
+<li><b>Will lawmakers settle whether Utah Water Ways has to follow the open meetings law?</b><br>Ask Sen. Scott Sandall, Senate sponsor of the 2023 bill, or your own legislators.</li>
+<li><b>Has the Energy Council voted to create the new energy district? If so, where?</b><br>Ask the <a href="https://energy.utah.gov/" target="_blank" rel="noopener">Office of Energy Development</a>. We didn't find a record of a vote.</li>
+<li><b>Why should Nucleus stay outside the records law if S.B. 38 makes it a state higher education agency?</b><br>Ask Sen. Wayne A. Harper, the bill's primary sponsor, through the <a href="https://senate.utah.gov/senate-roster/" target="_blank" rel="noopener">Senate roster</a>.</li>
+<li><b>Will the Spaceport committee ask Delta and Green River residents what they want before the state secures land?</b><br>Ask the <a href="https://connect.udot.utah.gov/?p=87318" target="_blank" rel="noopener">Utah Department of Transportation</a>.</li>
+<li><b>How do I apply for a seat?</b><br>Ask the governor's <a href="https://boards.utah.gov/" target="_blank" rel="noopener">boards and commissions office</a>.</li></ol>
+<div class="key"><p><b>How to watch one:</b> search the board's name on the <a href="https://www.utah.gov/pmn/" target="_blank" rel="noopener">Utah Public Notice Website</a>. You can sign up there for its notices.</p></div>
+<h3>Still checking</h3><ul><li>Whether each of the other boards posts agendas and minutes on time.</li><li>Who fills every seat today, and members' disclosure forms, including spouses' jobs.</li><li>The full seven-part score for the other 14 boards.</li></ul>
+<details class="q"><summary>Sources (tap to open)</summary><ul><li><a href="https://le.utah.gov/~2023/bills/hbillenr/HB0307.pdf" target="_blank" rel="noopener">H.B. 307 (2023), enrolled</a>: Utah Water Ways</li><li><a href="https://le.utah.gov/~2024/bills/hbillenr/HB0562.pdf" target="_blank" rel="noopener">H.B. 562 (2024), enrolled</a>: Fairpark District board</li><li><a href="https://le.utah.gov/~2024/bills/hbillenr/HB0491.pdf" target="_blank" rel="noopener">H.B. 491 (2024), enrolled</a>: Utah Privacy Governing Board</li><li><a href="https://le.utah.gov/~2024/bills/hbillenr/HB0410.pdf" target="_blank" rel="noopener">H.B. 410 (2024), enrolled</a>: Utah Energy Research Board</li><li><a href="https://le.utah.gov/~2024/bills/sbillenr/SB0211.pdf" target="_blank" rel="noopener">S.B. 211 (2024), enrolled</a>: Water District Water Development Council</li><li><a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0249.pdf" target="_blank" rel="noopener">H.B. 249 (2025), enrolled</a>: Utah Energy Council</li><li><a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0249.pdf" target="_blank" rel="noopener">H.B. 249 (2025), enrolled</a>: Nuclear Energy Consortium</li><li><a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0530.pdf" target="_blank" rel="noopener">H.B. 530 (2025), enrolled</a>: Nucleus Institute board</li><li><a href="https://le.utah.gov/Session/2025/bills/enrolled/SB0318.pdf" target="_blank" rel="noopener">S.B. 318 (2025), enrolled</a>: Prosecutor Conduct Commission</li><li><a href="https://le.utah.gov/Session/2025/bills/enrolled/SB0062.pdf" target="_blank" rel="noopener">S.B. 62 (2025), enrolled</a>: Spaceport Exploration Committee</li><li><a href="https://le.utah.gov/Session/2026/bills/enrolled/SB0254.pdf" target="_blank" rel="noopener">S.B. 254 (2026), enrolled</a>: Critical Minerals Council</li><li><a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0475.pdf" target="_blank" rel="noopener">H.B. 475 (2026), enrolled</a>: Economic Development Council</li><li><a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0410.pdf" target="_blank" rel="noopener">H.B. 410 (2026), enrolled</a>: Great Salt Lake Preservation Board</li><li><a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0492.pdf" target="_blank" rel="noopener">H.B. 492 (2026), enrolled</a>: State Housing Infrastructure Partnership Board</li><li><a href="https://le.utah.gov/Session/2026/bills/enrolled/SB0147.pdf" target="_blank" rel="noopener">S.B. 147 (2026), enrolled</a>: Medicaid Inspector General Advisory Board</li><li><a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0514.pdf" target="_blank" rel="noopener">H.B. 514 (2026), enrolled</a></li><li><a href="https://le.utah.gov/Session/2025/bills/enrolled/HB0070.pdf" target="_blank" rel="noopener">H.B. 70 (2025), enrolled</a></li><li><a href="https://le.utah.gov/Session/2027/bills/introduced/SB0011.pdf" target="_blank" rel="noopener">S.B. 11 (2027), introduced</a></li><li><a href="https://le.utah.gov/Session/2027/bills/introduced/SB0038.pdf" target="_blank" rel="noopener">S.B. 38 (2027), introduced</a></li><li><a href="https://le.utah.gov/interim/2026/pdf/00003644.pdf" target="_blank" rel="noopener">Accountable Budget Process recommendations, 2026</a></li><li><a href="https://le.utah.gov/interim/2026/pdf/00004012.pdf" target="_blank" rel="noopener">Spaceport Exploration Committee final report, Oct. 30, 2026</a></li><li><a href="https://energy.utah.gov/?p=5282" target="_blank" rel="noopener">Office of Energy Development, Boards and Partnerships (page dated Dec. 3, 2026)</a></li><li><a href="https://www.utah.gov/pmn/files/1534097.pdf" target="_blank" rel="noopener">Privacy Governing Board minutes, Sept. 23, 2026</a></li><li><a href="https://www.utah.gov/pmn/files/1451143.pdf" target="_blank" rel="noopener">Critical Minerals Council agenda, June 19, 2026</a></li><li><a href="https://www.utah.gov/pmn/files/1478609.pdf" target="_blank" rel="noopener">Critical Minerals Council agenda, Aug. 25, 2026</a></li><li><a href="https://www.utah.gov/pmn/files/1154799.pdf" target="_blank" rel="noopener">Fairpark District, first meeting minutes</a></li></ul></details>
+<details class="q"><summary>Related Hive pages (tap to open)</summary><ul><li><a href="https://weber-county-hive.github.io/Transparency/holding-power.html">Holding Power: how the rules kept one party in charge</a></li><li><a href="https://webercountyhive-coder.github.io/Nuclear-Energy/consortium-and-people.html">The Nuclear Consortium and the people</a></li><li><a href="https://weber-county-hive.github.io/Unelected-Power/">Unelected Power: the people on these boards</a></li><li><a href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb373.html">H.B. 373 (2024): repealing the air quality board</a></li><li><a href="https://weber-county-hive.github.io/bait-and-switch/weber-hive-bait-and-switch.html">Bills That Did the Opposite, Part 1</a></li><li><a href="https://weber-county-hive.github.io/bait-and-switch/weber-hive-bait-and-switch-part-2.html">Bills That Did the Opposite, Part 2</a></li><li><a href="https://weber-county-hive.github.io/candidates2026/six-questions-every-candidate.html">Questions every Utah candidate should answer (question 7 is about these boards)</a></li><li><a href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb507.html">H.B. 507 (2026): state development zones</a></li><li><a href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb254.html">S.B. 254 (2026): critical minerals</a></li><li><a href="weber-hive-committee-nrae.html">Natural Resources, Agriculture and Environment</a></li><li><a href="weber-hive-committee-economic-development.html">Economic Development committee</a></li><li><a href="weber-hive-committee-revenue-taxation.html">Revenue and Taxation committees</a></li></ul></details>
+</div></section>
+<section id="fixes"><div class="wrap"><div class="section-head"><span class="eyebrow">11 · Corrections</span><h2>What we corrected in December 2026</h2></div>
+
+<p>We reread every bill on this page from the official text. These things were wrong or unclear on our Aug. 30 version.</p>
+<div class="scroll"><table class="t"><tr><th>Item</th><th>What we had</th><th>What the record shows</th></tr><tr><td><b>H.B. 373 (2024)</b></td><td>We said it set up an "informal working group" picked by the Senate president and House speaker.</td><td>That was in an earlier version. It is not in the law that passed.</td></tr><tr><td><b>H.B. 373 (2024)</b></td><td>We said pollution-control rulemaking moved to the Board of Oil, Gas and Mining.</td><td>What moved was certifying equipment for a sales tax break at oil, gas and mining sites.</td></tr><tr><td><b>H.B. 420 and Chapter 264 (2025)</b></td><td>We listed them as two laws and named Sen. Cullimore as the sponsor.</td><td>They are one law. Rep. Andrew Stoddard was the primary sponsor. Sen. Cullimore was the Senate sponsor.</td></tr><tr><td><b>Air quality board repeal</b></td><td>We said Sen. Todd Weiler sponsored the 2024 repeal.</td><td>He didn't. The sponsors were Rep. Snider and Sen. Sandall.</td></tr><tr><td><b>S.B. 12 (2026)</b></td><td>We wrote that renewal of four environmental laws was "considered and declined" and that more than 30 programs got ten more years.</td><td>The bill leaves the four dates unchanged. The bill text doesn't show a discussion of them. Its summary lists 15 extended end dates, not all by ten years.</td></tr><tr><td><b>Privacy Governing Board</b></td><td>We credited S.B. 231 and H.B. 444.</td><td>H.B. 491 (2024) created it.</td></tr><tr><td><b>Land Conservation Board</b></td><td>We credited H.B. 62 (2024).</td><td>It was created in 2022. H.B. 62 (2024) is a Utah Water Ways bill.</td></tr><tr><td><b>Energy Council</b></td><td>We dated it to 2026.</td><td>It was created in 2025. The 2026 bill added to it.</td></tr><tr><td><b>Economic Development Council</b></td><td>We called it the "Coordinating" Council.</td><td>The law's name is Economic Development Council.</td></tr><tr><td><b>Privacy Governing Board score</b></td><td>We counted it as fully scored.</td><td>It has not been scored.</td></tr></table></div>
+</div></section>
+<script>
+(function(){var F=[].slice.call(document.querySelectorAll('.filters button')),C=[].slice.call(document.querySelectorAll('.bill'));
+function set(k){F.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.f===k)});C.forEach(function(e){e.hidden=!(k==='all'||e.dataset.k===k)})}
+F.forEach(function(b){b.onclick=function(){set(b.dataset.f)}});
+document.addEventListener('click',function(e){var l=e.target.closest&&e.target.closest('a[href^="#"]');if(!l)return;var t=document.querySelector(l.getAttribute('href'));if(t&&t.classList.contains('bill'))set('all');if(t&&t.id==='more')t.querySelector('details').open=true});
+})();
+</script>
+<div class="cm-note"><div class="wrap"><p class="fine">This page relies on public records: enrolled bills, the current Utah Code, recorded votes, agendas, minutes and reports. We searched the text of every bill passed in the 2023 through 2026 general sessions; some 2024 bills are posted as scans, so we read the Legislature's own text files for those. H.B. 307 (2023) was read with text recognition. Special sessions weren't searched. If you see a mistake, tell us and we'll fix it and show the date.</p></div></div>
+<div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
+<div class="hb-foot"><img src="https://weber-county-hive.github.io/-weber-county-hive-index/hive-bee-mark.png" alt=""><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span><span class="hb-tag">Local roots · Statewide reporting · Public records · You decide</span><p class="hb-line">We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-follow"><b>Follow the Hive:</b> <a href="https://webercountyhive.substack.com/subscribe">Subscribe free on Substack</a> · <a href="https://www.youtube.com/@uthive">YouTube @uthive</a> · <a href="https://www.instagram.com/uthivepolitics/">Instagram @uthivepolitics</a> · <a href="https://www.facebook.com/1143312335530461">Facebook: Weber County Hive</a> · <a href="https://www.tiktok.com/@uthivepolitics">TikTok @uthivepolitics</a> · <a href="https://bsky.app/profile/webercountyhive.bsky.social">Bluesky</a></p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Committees Board</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+<script>
+(function(){var L=[].slice.call(document.querySelectorAll('.bar a')),S=L.map(function(a){return document.querySelector(a.getAttribute('href'))});
+function on(){var k=0;S.forEach(function(s,i){if(s.getBoundingClientRect().top<130)k=i});L.forEach(function(a,i){var o=i===k;if(o&&!a.classList.contains('on')){var b=a.parentNode;b.scrollLeft=a.offsetLeft-b.offsetLeft-20}a.classList.toggle('on',o)})}
+addEventListener('scroll',on,{passive:true});on()})();
+</script>
+<script src="cm-shelf.js?v=3"></script>
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

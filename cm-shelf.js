@@ -15,7 +15,7 @@ var HBX = {
     {
       "callNumber": "CM 000.02",
       "slug": "weber-hive-committee-board-rubric",
-      "name": "The Board Wave, 2023–2026"
+      "name": "15 Boards You Never Voted On (The Board Wave, 2023–2026)"
     },
     {
       "callNumber": "CM 100.01",
