@@ -53,6 +53,11 @@ var HBX = {
       "name": "Economic Development & Workforce Services: Who Checks the Authorities?"
     },
     {
+      "callNumber": "CM 100.08",
+      "slug": "weber-hive-committee-revenue-taxation",
+      "name": "Revenue & Taxation: Who Writes the Tax Rules?"
+    },
+    {
       "callNumber": "CM 200.01",
       "slug": "weber-hive-committee-mida-board",
       "name": "MIDA's Board: Seven Seats"

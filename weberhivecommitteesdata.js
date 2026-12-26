@@ -70,6 +70,18 @@ const COMMITTEES = [
     status: "live"
   },
   {
+    id: "revenue-taxation",
+    name: "Revenue & Taxation",
+    short: "TAX",
+    chambers: "House standing · Senate standing · Joint interim",
+    controls: "Income, sales, property and phone taxes; tax credits; tax notices",
+    summary: "New chairs for 2027, and 12 of 20 members who weren't on last year's lists. Six tax bills are already recommended. One, S.B. 22, would end three reports on big changes in property values; the last one listed 35 Weber County properties, third most in Utah.",
+    date: "2026-12-25",
+    tags: ["legislature", "taxes", "property tax", "transparency"],
+    page: "weber-hive-committee-revenue-taxation.html",
+    status: "live"
+  },
+  {
     id: "economic-development",
     name: "Economic Development & Workforce Services",
     short: "EDWS",
