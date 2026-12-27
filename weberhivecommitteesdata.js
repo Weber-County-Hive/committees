@@ -70,6 +70,18 @@ const COMMITTEES = [
     status: "live"
   },
   {
+    id: "public-utilities-energy-transportation",
+    name: "Public Utilities, Energy & Transportation",
+    short: "PUTR",
+    chambers: "Two House standing · One Senate standing · Two joint interim",
+    controls: "Electricity, natural gas and nuclear power; roads, transit, vehicles and driver licenses",
+    summary: "One of 33 seats belongs to a district that includes Weber County. H.B. 139 would have Rocky Mountain Power cover 20% when power costs run over the plan. Customers cover all of it today, and the company asked for $190.6 million for 2025.",
+    date: "2026-12-27",
+    tags: ["legislature", "energy", "utilities", "transportation", "nuclear"],
+    page: "weber-hive-committee-public-utilities-energy-transportation.html",
+    status: "live"
+  },
+  {
     id: "political-subdivisions-government-operations",
     name: "Political Subdivisions & Government Operations",
     short: "PSGO",

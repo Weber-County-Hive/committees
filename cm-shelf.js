@@ -63,6 +63,11 @@ var HBX = {
       "name": "Political Subdivisions & Government Operations: Who Sets the Rules for Cities, Counties and Elections?"
     },
     {
+      "callNumber": "CM 100.10",
+      "slug": "weber-hive-committee-public-utilities-energy-transportation",
+      "name": "Public Utilities, Energy & Transportation: Who Decides What Goes on Your Power Bill?"
+    },
+    {
       "callNumber": "CM 200.01",
       "slug": "weber-hive-committee-mida-board",
       "name": "MIDA's Board: Seven Seats"
